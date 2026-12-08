@@ -1,0 +1,123 @@
+% ============================================================================
+% Statement of Purpose (Master Template)
+% ============================================================================
+% Paper size: US Letter by default. Switch to `a4paper` if required by the
+% target university or program.
+\documentclass[11pt, letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[
+  margin=1in,
+  top=0.95in,
+  bottom=0.95in,
+  headheight=18pt,
+  headsep=14pt,
+  footskip=24pt
+]{geometry}
+\usepackage{xcolor}
+\usepackage[
+  colorlinks=true,
+  linkcolor=AccentColor,
+  urlcolor=AccentColor,
+  citecolor=AccentColor
+]{hyperref}
+
+% --- Applicant & Target Metadata (Update before compiling) ------------------
+\newcommand{\ApplicantName}{[Applicant Full Name]}
+\newcommand{\ApplicantEmail}{[applicant@email.com]}
+\newcommand{\TargetProgram}{[Target Degree \& Program, e.g., Ph.D. in Computer Science]}
+\newcommand{\TargetUniversity}{[Target University]}
+\newcommand{\IntakeTerm}{[Intake Term, e.g., Fall 2027]}
+
+% --- Typography & Color Palette ---------------------------------------------
+\definecolor{AccentColor}{RGB}{32, 58, 96}
+\definecolor{MutedText}{RGB}{95, 102, 112}
+\definecolor{RuleColor}{RGB}{205, 212, 220}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\linespread{1.15}
+
+\hypersetup{
+  pdftitle={Statement of Purpose - \ApplicantName},
+  pdfauthor={\ApplicantName},
+  pdfsubject={Application for \TargetProgram\ at \TargetUniversity}
+}
+
+% --- Subtle Running Header & Footer (Pure LaTeX, zero extra packages) -------
+\makeatletter
+\newcommand{\ps@sop}{%
+  \renewcommand{\@oddhead}{%
+    \parbox{\textwidth}{%
+      {\small\color{MutedText}\ApplicantName\hfill\TargetProgram\ $|$ \TargetUniversity}\\[-0.35em]
+      {\color{RuleColor}\rule{\textwidth}{0.4pt}}%
+    }%
+  }%
+  \renewcommand{\@evenhead}{\@oddhead}%
+  \renewcommand{\@oddfoot}{\hfil{\small\color{MutedText}Page \thepage\ of \pageref*{LastPage}}\hfil}%
+  \renewcommand{\@evenfoot}{\@oddfoot}%
+}
+\newcommand{\ps@sopfirst}{%
+  \renewcommand{\@oddhead}{}%
+  \renewcommand{\@evenhead}{}%
+  \renewcommand{\@oddfoot}{\hfil{\small\color{MutedText}Page \thepage\ of \pageref*{LastPage}}\hfil}%
+  \renewcommand{\@evenfoot}{\@oddfoot}%
+}
+\makeatother
+
+\pagestyle{sop}
+\AtEndDocument{\label{LastPage}}
+
+% --- Document Body ----------------------------------------------------------
+\begin{document}
+\thispagestyle{sopfirst}
+
+% Title Block
+\begin{flushleft}
+  {\LARGE\bfseries\color{AccentColor} Statement of Purpose}\\[0.3em]
+  {\normalsize\color{MutedText}\ApplicantName\ $\cdot$ \ApplicantEmail}\\[0.15em]
+  {\normalsize\color{MutedText}\TargetProgram\ $\cdot$ \TargetUniversity\ (\IntakeTerm)}
+\end{flushleft}
+\vspace{-0.3em}
+{\color{RuleColor}\hrule height 0.75pt}
+\vspace{0.8em}
+
+% ----------------------------------------------------------------------------
+% 1. Opening Hook & Central Research/Career Question
+%    - Ground the reader in a specific problem, observation, or turning point.
+%    - State clearly what you want to study or build, and why it matters.
+% ----------------------------------------------------------------------------
+[PLACEHOLDER: Opening paragraph — introduce the specific technical or academic problem that motivates your graduate study, anchored in a concrete moment or project rather than a generic childhood story. End with a clear statement of your intended focus in \TargetProgram.]
+
+% ----------------------------------------------------------------------------
+% 2. Academic Foundation & Research/Technical Experience (Body 1)
+%    - Follow Context -> Action -> Result -> Meaning.
+%    - Cite concrete tools, methods, datasets, metrics, or publications.
+% ----------------------------------------------------------------------------
+[PLACEHOLDER: Primary research or engineering experience — describe the problem context, the specific methods or experiments you designed and executed, measurable outcomes, and what this work taught you about how you approach open questions.]
+
+% ----------------------------------------------------------------------------
+% 3. Secondary Experience / Depth & Breadth (Body 2)
+%    - Highlight complementary coursework, thesis, industry impact, or leadership.
+%    - Show progression toward independent research or advanced practice.
+% ----------------------------------------------------------------------------
+[PLACEHOLDER: Secondary project, thesis, or professional role — highlight a distinct skill set, methodological challenge, or cross-disciplinary insight that prepares you for graduate-level work.]
+
+% ----------------------------------------------------------------------------
+% 4. Program & Faculty Fit ("Why \TargetUniversity?")
+%    - Name 2--3 specific faculty members, labs, papers, or courses.
+%    - Explain the intellectual bridge between their work and your background.
+% ----------------------------------------------------------------------------
+[PLACEHOLDER: Program and faculty fit — explain why \TargetProgram\ at \TargetUniversity\ is the right environment for your goals. Reference 2--3 specific faculty members, research groups, recent papers, or distinctive courses and articulate how your prior experience connects to their active research.]
+
+% ----------------------------------------------------------------------------
+% 5. Future Goals & Closing
+%    - Connect short-term graduate goals with long-term research/career impact.
+%    - Keep the closing concise, grounded, and forward-looking.
+% ----------------------------------------------------------------------------
+[PLACEHOLDER: Goals and closing — summarize your short-term objectives during the degree and your long-term research or career trajectory, closing on a clear, unembellished note of readiness.]
+
+\end{document}
