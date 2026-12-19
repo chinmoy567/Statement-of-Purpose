@@ -151,10 +151,11 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, currently a skeleton with `[PLACEHOLDER]` markers. Intake is set to Fall 2027.
+- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, a partial draft written from the academic record in `SOP/profile.md`, with `[PLACEHOLDER]` markers for projects, motivation and goal. Intake is set to Fall 2027.
 
 ## Open items
 
-- Needed from the user: degree, university, year and GPA; two or three projects or jobs with results; career goal; Canadian or international applicant; English test or exemption.
+- Needed from the user: capstone and one other project or job, with own part and result; motivation; career goal; Canadian or international applicant.
+- Degree, university and grades are in `SOP/profile.md`. Check the certificate dates noted there, and whether the medium-of-instruction certificate removes the need for an English test.
 - Check the application form for a character limit on the Statement of Interest.
 - Not collected: special and ancillary fee amounts, official course descriptions, current course instructors.
