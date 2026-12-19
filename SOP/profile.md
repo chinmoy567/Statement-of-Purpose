@@ -213,3 +213,5 @@ CGPA = Σ (credits in a course × grade point earned in that course) / total num
 - Freelance work: pharmacy and medicine business software (inventory, sales), which the clients use; also several e-commerce systems.
 - Spends most days designing software: talking with clients and discussing with team members how to build it.
 - Feels a software engineering master's will help with this.
+- Pharmacy software: built as freelance work; the client still uses it.
+- At DOT-iT (the company joined): college management software for a college (name heard as "Kuala Biggan College", spelling to confirm), and portfolio sites for several doctors.
