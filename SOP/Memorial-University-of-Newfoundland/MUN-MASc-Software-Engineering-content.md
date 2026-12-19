@@ -175,7 +175,7 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, a full draft with no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names no faculty.
+- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, a full draft with no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names Dr. Czarnuch (human detection and tracking; see [personal site](https://www.engr.mun.ca/~sczarnuch/), which looks dated) and elective AI 6001. It is over the length target on purpose; the applicant will trim it later.
 
 ## Open items
 
