@@ -8,41 +8,36 @@ This repository is a self-contained **LaTeX + Claude Code** workspace for resear
 
 - `sop.tex` — Clean, single-column master LaTeX SOP template (`article`, `geometry`, `lmodern`, `microtype`, `hyperref`, `xcolor`).
 - `sop.pdf` — Compiled PDF output from `sop.tex`.
-- `build/` — Directory for all LaTeX auxiliary files (`.aux`, `.log`, `.out`, `.toc`, `.fls`, `.fdb_latexmk`, `.synctex.gz`). Keep the workspace root and `sops/` free of auxiliary clutter.
-- `sops/` — Tailored, university- and program-specific SOP files (e.g., `sops/stanford-cs-phd.tex` and `sops/stanford-cs-phd.pdf`).
-- `sop/` — Working directory used by the SOP agent pipeline for structured intake notes, voice profiles, stories, research notes, outlines, markdown drafts, and audit reports:
-  - `sop/01-intake.md`, `sop/01b-voice-profile.md`, `sop/01c-stories.md`, `sop/samples/`
-  - `sop/02-program-research.md`, `sop/02b-positioning.md`, `sop/03-outline.md`
-  - `sop/04-draft-v1.md`, `sop/05-draft-v2.md`, `sop/universities/<name>.md`
-  - `sop/06-review.md`, `sop/07-ai-audit.md`, `sop/08-uniqueness-audit.md`, `sop/09-fact-check.md`, `sop/teacher-read.md`, `sop/readability-report.md`, and edit logs.
+- `build/` — Directory for all LaTeX auxiliary files (`.aux`, `.log`, `.out`, `.toc`, `.fls`, `.fdb_latexmk`, `.synctex.gz`). Keep the workspace root and `SOP/` free of auxiliary clutter.
+- `SOP/<University>/` — One folder per university, holding its tailored `.tex` and `.pdf` (e.g., `SOP/University-of-Calgary/UCalgary-MEng-Software-ECE.tex`).
+- `SOP/` — Working directory used by the SOP agent pipeline for structured intake notes, voice profiles, stories, research notes, outlines, markdown drafts, and audit reports:
+  - `SOP/01-intake.md`, `SOP/01b-voice-profile.md`, `SOP/01c-stories.md`, `SOP/samples/`
+  - `SOP/02-program-research.md`, `SOP/02b-positioning.md`, `SOP/03-outline.md`
+  - `SOP/04-draft-v1.md`, `SOP/05-draft-v2.md`, `SOP/universities/<name>.md`
+  - `SOP/06-review.md`, `SOP/07-ai-audit.md`, `SOP/08-uniqueness-audit.md`, `SOP/09-fact-check.md`, `SOP/teacher-read.md`, `SOP/readability-report.md`, and edit logs.
 - `.claude/skills/` — Modular SOP skills (`sop-*`).
 - `.claude/agents/` — Specialized SOP subagents (`sop-*`).
 
 ---
 
-## 2. Compile Command Rules
+## 2. Compile Rules
 
-When the user types **`compile`** (or asks to compile a specific `.tex` file such as `compile sops/mit-eecs.tex`):
+**Mandatory: every change to a `.tex` file, however small, is recompiled in the same turn, so its PDF always matches the source.** Do not wait to be asked. The user can also type **`compile`** (default target: `sop.tex`).
 
-1. **Default target**: If no filename is given, compile `sop.tex`.
-2. **Compilation**:
-   - For root `sop.tex`:
+1. **Compile twice**, sending all output to `build/`, so `Page X of Y` resolves:
+   - Root `sop.tex`, run from the workspace root:
      ```powershell
-     pdflatex -interaction=nonstopmode sop.tex
-     pdflatex -interaction=nonstopmode sop.tex
+     pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build sop.tex
+     pdflatex -interaction=nonstopmode -halt-on-error -output-directory=build sop.tex
      ```
-     (Run twice so `Page X of Y` via `lastpage` and `hyperref` references resolve cleanly.)
-   - For a tailored file in `sops/` (e.g., `sops/<name>.tex`):
+   - A file in `SOP/<University>/`, run from inside that folder:
      ```powershell
-     pdflatex -interaction=nonstopmode -output-directory=sops sops/<name>.tex
-     pdflatex -interaction=nonstopmode -output-directory=sops sops/<name>.tex
+     pdflatex -interaction=nonstopmode -halt-on-error -output-directory=../../build <name>.tex
+     pdflatex -interaction=nonstopmode -halt-on-error -output-directory=../../build <name>.tex
      ```
-3. **Clean up auxiliary files into `build/`**:
-   - Move all generated auxiliary files (`*.aux`, `*.log`, `*.out`, `*.toc`, `*.fls`, `*.fdb_latexmk`, `*.synctex.gz`) from the workspace root and/or `sops/` into `build/`.
-   - Keep only `.tex` and `.pdf` in the root and `sops/`.
-4. **Verification**:
-   - Check the exit code and `build/<name>.log` for errors, missing references, or severe overfull boxes.
-   - Report the output PDF path and final page count (and verify it meets any university page limit).
+2. **Move the PDF** from `build/<name>.pdf` to sit next to its `.tex`, replacing the old one.
+3. **No junk files** (`*.aux`, `*.log`, `*.out`, `*.toc`, `*.fls`, `*.fdb_latexmk`, `*.synctex.gz`) in the root or in `SOP/`. They belong only in `build/`.
+4. **Verify**: check the exit code and `build/<name>.log` for errors, missing references and severe overfull boxes. Report the PDF path and page count, and check any page limit. If compiling fails, fix it before committing.
 
 ---
 
@@ -51,18 +46,18 @@ When the user types **`compile`** (or asks to compile a specific `.tex` file suc
 Follow the end-to-end workflow defined in `.claude/skills/sop-write/SKILL.md` and orchestrate the existing agents and skills in `.claude/agents/` and `.claude/skills/` rather than writing generic prose in one shot.
 
 ### Phase A — Raw Material & Voice
-- **`sop-interviewer`** (uses `sop-intake`) -> collects facts, experiences, metrics, and goals into `sop/01-intake.md`. Ask in small batches (3–4 questions).
-- **`sop-voice-analyst`** (uses `sop-voice-profile`) -> studies `sop/01-intake.md` and writing samples in `sop/samples/` to produce `sop/01b-voice-profile.md`.
-- **`sop-story-miner`** (uses `sop-story-mining`) -> surfaces specific, memorable, non-generic stories into `sop/01c-stories.md`.
+- **`sop-interviewer`** (uses `sop-intake`) -> collects facts, experiences, metrics, and goals into `SOP/01-intake.md`. Ask in small batches (3–4 questions).
+- **`sop-voice-analyst`** (uses `sop-voice-profile`) -> studies `SOP/01-intake.md` and writing samples in `SOP/samples/` to produce `SOP/01b-voice-profile.md`.
+- **`sop-story-miner`** (uses `sop-story-mining`) -> surfaces specific, memorable, non-generic stories into `SOP/01c-stories.md`.
 
 ### Phase B — Strategy & Outlining
-- **`sop-researcher`** (uses `sop-program-research`) -> verifies official prompt, word/page limit, deadlines, 2–4 faculty with recent papers/projects, labs, and courses into `sop/02-program-research.md`.
-- **`sop-positioning-strategist`** (uses `sop-positioning`) -> defines the applicant's core angle and differentiators in `sop/02b-positioning.md`.
-- **`sop-outliner`** (uses `sop-outline`) -> creates paragraph-by-paragraph structure and word budgets in `sop/03-outline.md`.
-- **Gate**: Pause and obtain user approval on `sop/03-outline.md` before drafting.
+- **`sop-researcher`** (uses `sop-program-research`) -> verifies official prompt, word/page limit, deadlines, 2–4 faculty with recent papers/projects, labs, and courses into `SOP/02-program-research.md`.
+- **`sop-positioning-strategist`** (uses `sop-positioning`) -> defines the applicant's core angle and differentiators in `SOP/02b-positioning.md`.
+- **`sop-outliner`** (uses `sop-outline`) -> creates paragraph-by-paragraph structure and word budgets in `SOP/03-outline.md`.
+- **Gate**: Pause and obtain user approval on `SOP/03-outline.md` before drafting.
 
 ### Phase C — Drafting & Iterative Editing
-- **`sop-drafter`** (uses `sop-opening-hook`, `sop-draft-section`, `sop-fit-paragraph`, `sop-voice-profile`, `sop-ai-tells`) -> writes `sop/04-draft-v1.md`.
+- **`sop-drafter`** (uses `sop-opening-hook`, `sop-draft-section`, `sop-fit-paragraph`, `sop-voice-profile`, `sop-ai-tells`) -> writes `SOP/04-draft-v1.md`.
 - **`sop-humanizer`** (uses `sop-ai-tells`, `sop-humanize-rewrite`, `sop-rhythm-and-voice`, `sop-specificity-pass`) -> strips AI patterns and restores authentic voice.
 - **`sop-plain-english-writer`** (uses `sop-plain-english`, `sop-word-choice`) & **`sop-word-choice-advisor`** (uses `sop-word-choice`) -> simplifies inflated phrasing and fixes collocations.
 - **`sop-sentence-naturalizer`** (uses `sop-natural-sentences`) -> rewrites machine-sounding lines using concrete details.
@@ -72,19 +67,19 @@ Follow the end-to-end workflow defined in `.claude/skills/sop-write/SKILL.md` an
 - **`sop-editor`** (uses `sop-edit-checklist`) -> final line polish and strict word-limit compliance.
 
 ### Phase D — University Tailoring & LaTeX Formatting
-- **`sop-university-tailor`** (uses `sop-university-tailoring`) -> produces tailored per-university drafts (`sop/universities/<university>.md`).
-- Format the approved master draft into `sop.tex` and each tailored university version into `sops/<university>-<program>.tex`:
+- **`sop-university-tailor`** (uses `sop-university-tailoring`) -> produces tailored per-university drafts (`SOP/universities/<university>.md`).
+- Format the approved master draft into `sop.tex` and each tailored university version into `SOP/<University>/<file>.tex`:
   - Escape LaTeX special characters (`&`, `%`, `$`, `#`, `_`, `{`, `}`) properly.
   - Use `--` for en-dashes and `---` for em-dashes; use proper LaTeX quotes (`` ``...'' ``).
   - Compile to PDF and verify page count and layout.
 
 ### Phase E — Quality Gates (Must Pass Before Submission)
-- **`sop-ai-auditor`** (uses `sop-ai-tells`, `sop-specificity-pass`) -> must score 8+/10 on "sounds human and specific" (`sop/07-ai-audit.md`).
-- **`sop-uniqueness-auditor`** (uses `sop-uniqueness-test`) -> passes name-swap, university-swap, and generic-SOP checks (`sop/08-uniqueness-audit.md`).
-- **`sop-teacher-reader`** (uses `sop-teacher-reader-test`) -> busy professor skim test (`sop/teacher-read.md`).
-- **`sop-reviewer`** (uses `sop-final-check`) -> admissions committee rubric verdict `"ready"` (`sop/06-review.md`).
-- **`sop-fact-checker`** -> verifies every claim against `sop/01-intake.md` and `sop/02-program-research.md` (`sop/09-fact-check.md`).
-- Re-run grammar, readability, and line-editing checks on each tailored version in `sops/` before final compilation.
+- **`sop-ai-auditor`** (uses `sop-ai-tells`, `sop-specificity-pass`) -> must score 8+/10 on "sounds human and specific" (`SOP/07-ai-audit.md`).
+- **`sop-uniqueness-auditor`** (uses `sop-uniqueness-test`) -> passes name-swap, university-swap, and generic-SOP checks (`SOP/08-uniqueness-audit.md`).
+- **`sop-teacher-reader`** (uses `sop-teacher-reader-test`) -> busy professor skim test (`SOP/teacher-read.md`).
+- **`sop-reviewer`** (uses `sop-final-check`) -> admissions committee rubric verdict `"ready"` (`SOP/06-review.md`).
+- **`sop-fact-checker`** -> verifies every claim against `SOP/01-intake.md` and `SOP/02-program-research.md` (`SOP/09-fact-check.md`).
+- Re-run grammar, readability, and line-editing checks on each tailored version in `SOP/` before final compilation.
 
 ---
 
@@ -105,7 +100,13 @@ Follow the end-to-end workflow defined in `.claude/skills/sop-write/SKILL.md` an
 
 ---
 
-## 5. Version Control Rules
+## 5. Version Control Rules (Strict)
 
-- **Ask before initializing or committing**: Do not run `git init`, stage/commit files automatically, or push to a remote repository without explicit user permission.
-- **Ignore policy**: Ask the user before modifying `.gitignore` or tracking generated PDFs / `build/` artifacts.
+**Every single change, however small, is committed and then pushed immediately.** The user has given standing permission for this; do not ask each time.
+
+1. One logical change = one commit with a clear message. Do not batch unrelated changes.
+2. For a `.tex` change: edit, compile (Section 2), then commit the `.tex` and its updated PDF together.
+3. Stage files by name. Never commit new files from `build/`.
+4. Run `git push` right after each commit. If the commit or push fails, tell the user; do not force-push.
+5. This repository is **public**. Before first committing a new kind of personal information (contact details, grades, ID numbers, transcripts, CV, intake notes, writing samples), tell the user it will be publicly visible and get a yes.
+6. Ask before running `git init` or modifying `.gitignore`.
