@@ -12,7 +12,6 @@ Each university folder has its own `SOP/<University>/<name>-content.md` (same ba
 
 ## 1. Directory & File Structure
 
-- `templates/sop.tex` — Blank master LaTeX template. Its PDF is not kept.
 - `build/` — Directory for all LaTeX auxiliary files (`.aux`, `.log`, `.out`, `.toc`, `.fls`, `.fdb_latexmk`, `.synctex.gz`). Keep the workspace root and `SOP/` free of auxiliary clutter.
 - `SOP/<University>/` — One folder per university, holding its tailored `.tex` and `.pdf` (e.g., `SOP/University-of-Calgary/UCalgary-MEng-Software-ECE.tex`).
 - `SOP/` — Working directory used by the SOP agent pipeline for structured intake notes, voice profiles, stories, research notes, outlines, markdown drafts, and audit reports:
@@ -30,14 +29,13 @@ Each university folder has its own `SOP/<University>/<name>-content.md` (same ba
 **Mandatory: every change to a `.tex` file, however small, is recompiled in the same turn, so its PDF always matches the source.** Do not wait to be asked. The user can also type **`compile`** (default target: all three files in `SOP/`).
 
 1. **Compile twice**, sending all output to `build/`, so `Page X of Y` resolves:
-   - The template, only to check it compiles: run from `templates/` with `-output-directory=../build`. Leave its PDF in `build/`.
    - A file in `SOP/<University>/`, run from inside that folder:
      ```powershell
      pdflatex -interaction=nonstopmode -halt-on-error -output-directory=../../build <name>.tex
      pdflatex -interaction=nonstopmode -halt-on-error -output-directory=../../build <name>.tex
      ```
 2. **Move the PDF** from `build/<name>.pdf` to sit next to its `.tex`, replacing the old one.
-3. **No junk files** (`*.aux`, `*.log`, `*.out`, `*.toc`, `*.fls`, `*.fdb_latexmk`, `*.synctex.gz`) in the root, `templates/` or `SOP/`. They belong only in `build/`.
+3. **No junk files** (`*.aux`, `*.log`, `*.out`, `*.toc`, `*.fls`, `*.fdb_latexmk`, `*.synctex.gz`) in the root or `SOP/`. They belong only in `build/`.
 4. **Verify**: check the exit code and `build/<name>.log` for errors, missing references and severe overfull boxes. Report the PDF path and page count, and check any page limit. If compiling fails, fix it before committing.
 
 ---
@@ -69,7 +67,7 @@ Follow the end-to-end workflow defined in `.claude/skills/sop-write/SKILL.md` an
 
 ### Phase D — University Tailoring & LaTeX Formatting
 - **`sop-university-tailor`** (uses `sop-university-tailoring`) -> produces tailored per-university drafts (`SOP/universities/<university>.md`).
-- Format the approved master draft into `templates/sop.tex` if needed, and each tailored university version into `SOP/<University>/<file>.tex`:
+- Format each tailored university version into `SOP/<University>/<file>.tex`:
   - Escape LaTeX special characters (`&`, `%`, `$`, `#`, `_`, `{`, `}`) properly.
   - Use `--` for en-dashes and `---` for em-dashes; use proper LaTeX quotes (`` ``...'' ``).
   - Compile to PDF and verify page count and layout.
