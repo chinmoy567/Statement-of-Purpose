@@ -24,7 +24,31 @@ Found during research:
 
 Use the name **Statement of Interest** in the document and in anything sent to MUN. It is a section of the online application. MUN says "most academic units place considerable emphasis on this section."
 
-No program-specific prompt or page limit was found on the apply page or program pages. Open the application form to check for a character limit.
+The only written guidance on the [apply page](https://www.mun.ca/become/graduate/apply-to-memorial/) (updated Dec 02, 2026): "Ensure that the "Statement of Interest" section is properly completed, as most academic units place considerable emphasis on this section."
+
+### Format rules (checked 2026-12-19)
+
+| Item | Official rule | What we use |
+|---|---|---|
+| Word count | None written. MUN's video says about 600 to 1,000 words unless a program says otherwise | 700 to 900 words |
+| Character or page limit | None published | Two pages at most |
+| Font and text size | None published | 11 pt |
+| Spacing, margins, paper size | None published | 1.15 spacing, 1 inch, US Letter |
+| File format | Not stated. It is called a "section" of the online application, so it may be a typed text box | PDF, plus plain text ready to paste |
+| Prompt or headings | None published | No headings |
+
+The "What we use" column is our choice, not a MUN rule.
+
+Checked and found nothing on format: the apply page, the [program page](https://mun.ca/become/graduate/programs-and-courses/software-engineering/) (updated Oct 27, 2026), the [Faculty program page](https://www.mun.ca/engineering/graduate/programs/software-engineering/), the [Engineering graduate page](https://www.mun.ca/engineering/graduate/), calendar sections 8.7, 4.1 and 4.2 (partly read as tool summaries), and the [additional forms page](https://www.mun.ca/become/graduate/apply-to-memorial/additional-forms/) (no entry for this program). apply.mun.ca shows only a sign-in page, so the form itself has not been seen.
+
+### Application upload rules (apply page)
+
+- The application must be completed in English and submitted online.
+- Documents go under "Documents and Supplemental Items" and **cannot be deleted once uploaded**, so upload final versions only.
+- Transcripts are uploaded after submitting. Non-English ones need an official or notarized translation.
+- Also uploaded: an updated resume, and degree confirmation if the degree is not on the transcript.
+- Referees are entered by email and submit online. They can't be family, friends, students or people who report to you.
+- All documents must be received by the deadline.
 
 ### MUN's official video guidance
 
@@ -157,5 +181,6 @@ Current course instructors are not confirmed.
 
 - Applicant to confirm: own part in the team project, career goal and target country, Canadian or international status, English test or exemption.
 - Degree, university and grades are in `SOP/profile.md`. Check the certificate dates noted there, and whether the medium-of-instruction certificate removes the need for an English test.
-- Check the application form for a character limit on the Statement of Interest.
+- Sign in at apply.mun.ca and check whether the Statement of Interest is a text box or an upload, and whether it has a character limit.
+- The draft body is about 640 words (rough count), under our 700 to 900 target but inside MUN's 600 to 1,000.
 - Not collected: special and ancillary fee amounts, official course descriptions, current course instructors.
