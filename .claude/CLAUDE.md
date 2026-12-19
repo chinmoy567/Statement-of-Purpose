@@ -6,7 +6,7 @@ This repository is a self-contained **LaTeX + Claude Code** workspace for resear
 
 ## 0. University Context Files
 
-Each university folder has its own `SOP/<University>/content.md` with that university's links, verified facts and open items. **Read it before working on that university's SOP, and update it whenever any of these change.** Keep personal details out of it.
+Each university folder has its own `SOP/<University>/<name>-content.md` (same base name as its `.tex` file) with that university's links, verified facts and open items. **Read it before working on that university's SOP, and update it whenever any of these change.** Keep personal details out of it.
 
 ---
 
