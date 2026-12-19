@@ -203,3 +203,13 @@ CGPA = Σ (credits in a course × grade point earned in that course) / total num
 ## To check
 
 - The medium-of-instruction certificate is dated 06 October 2026 and says the degree has been awarded, but the transcript gives the completion date as 26 November 2026. Confirm with the university before submitting these documents.
+
+## Motivation in the applicant's own account (told 2026-12-19, lightly tidied)
+
+- Chose computer science independently. In Bangladesh parents often decide the field of study.
+- Mother is a nurse; father is involved with a diagnosis centre (role to confirm). The family's connections are in medicine.
+- Preferred practical work to theory. Aimed for top lab results and to be the most technical person in the batch and university.
+- Built much of the software the university needed (which systems: to confirm).
+- Freelance work: pharmacy and medicine business software (inventory, sales), which the clients use; also several e-commerce systems.
+- Spends most days designing software: talking with clients and discussing with team members how to build it.
+- Feels a software engineering master's will help with this.
