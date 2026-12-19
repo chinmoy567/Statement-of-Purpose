@@ -16,6 +16,12 @@ Recheck before submitting. The pages read gave no SOP word or page limit.
 - Courses include CS6415 (Network Security), CS6417 (Software Security), CS6419 (Digital Forensics), CS6495 (Capstone).
 - Other source: https://www.unb.ca/fredericton/cs/grad/admission.html
 
+## Degree and English (checked 2026-12-19)
+
+- Accepts an undergraduate degree in computer science or a related discipline.
+- English: IELTS Academic 7 (online version not accepted), TOEFL iBT 5 new scale (speaking and writing at least 4.5), Duolingo 125 (sub-scores 105), or PTE 65. Exemption for more than two years at an English-speaking institution within the last five; no medium-of-instruction letter is mentioned. Source: https://www.unb.ca/gradstudies/admissions/international.html
+- International applicants outside Canada should apply at least six months ahead. Contacts: csgrad@unb.ca, cic@unb.ca.
+
 ## Files
 
 - `UNB-MACSec-Applied-Cybersecurity.tex` and `UNB-MACSec-Applied-Cybersecurity.pdf`: the SOP, currently a skeleton with `[PLACEHOLDER]` markers.

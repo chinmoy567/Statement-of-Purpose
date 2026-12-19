@@ -17,6 +17,11 @@ Recheck before submitting. The pages read gave no SOP word or page limit.
 - No supervisor needed. The grad page lists no references or work samples.
 - Other source: https://calendar.ucalgary.ca/programs/ENECMENG/admissions-cMwRI
 
+## English and degree wording (checked 2026-12-19)
+
+- FGS minimum: IELTS 6.5 (no band below 6.0), TOEFL iBT 86 (4.5 new scale), Duolingo 125 (no sub-score below 105), or PTE 59. No medium-of-instruction waiver is mentioned on the pages read. Source: https://grad.ucalgary.ca/future-students/graduate/admissions/how-apply
+- The Software specialization asks for a bachelor's degree in engineering and does not mention computer science. Ask meng@ucalgary.ca whether a BSc in CSE counts.
+
 ## Files
 
 - `UCalgary-MEng-Software-ECE.tex` and `UCalgary-MEng-Software-ECE.pdf`: the SOP, currently a skeleton with `[PLACEHOLDER]` markers.
