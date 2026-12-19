@@ -175,12 +175,12 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, a partial draft written from the academic record in `SOP/profile.md`, with `[PLACEHOLDER]` markers for projects, motivation and goal. Intake is set to Fall 2027.
+- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, a full draft with no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names no faculty.
 
 ## Open items
 
-- Applicant to confirm: own part in the team project, career goal and target country, Canadian or international status, English test or exemption.
+- Applicant to confirm: Canadian or international status, and English test or exemption.
 - Degree, university and grades are in `SOP/profile.md`. Check the certificate dates noted there, and whether the medium-of-instruction certificate removes the need for an English test.
 - Sign in at apply.mun.ca and check whether the Statement of Interest is a text box or an upload, and whether it has a character limit.
-- The draft body is about 640 words (rough count), under our 700 to 900 target but inside MUN's 600 to 1,000.
+- Recount the words against the 700 to 900 target before submitting.
 - Not collected: special and ancillary fee amounts, official course descriptions, current course instructors.
