@@ -53,5 +53,5 @@ Recheck before submitting. None of the pages read gave an SOP word or page limit
 
 ## Status and open items
 
-- The three skeletons are committed locally but not pushed: they contain contact details and the repository is public. Waiting for the user's decision.
+- The three skeletons are pushed to the public GitHub repository.
 - Still needed from the user: degree, university, year and GPA; two or three projects or jobs with results; career goal; intake term and whether applying as an international student.
