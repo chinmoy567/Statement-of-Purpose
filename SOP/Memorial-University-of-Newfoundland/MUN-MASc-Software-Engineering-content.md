@@ -18,12 +18,57 @@ Found during research:
 - [Graduate Internship Program 2027](https://www.mun.ca/engineering/graduate/graduate-internship-program-2027/)
 - [Research group: Software Engineering and Programming Languages](https://www.mun.ca/engineering/ece/research/research-groups/software-engineering-and-programming-languages/)
 
-## The Statement of Interest (what MUN asks for)
+## The Statement of Interest (MUN's name for the SOP)
 
-- The online application has a "Statement of Interest" section. MUN says "most academic units place considerable emphasis on this section."
-- **No program-specific prompt, word limit or page limit** was found on the apply page or the program pages.
-- The apply page points to a video, "Statement of interest for graduate school: How to write an effective statement of interest". It has not been watched.
-- Open the application form to see whether the box has a character limit.
+**Applicant's target intake: Fall 2027.**
+
+Use the name **Statement of Interest** in the document and in anything sent to MUN. It is a section of the online application. MUN says "most academic units place considerable emphasis on this section."
+
+No program-specific prompt or page limit was found on the apply page or program pages. Open the application form to check for a character limit.
+
+### MUN's official video guidance
+
+Source: [How to write an effective statement of interest](https://www.youtube.com/watch?v=72w8mUo0_8g), linked from the apply page. Speaker: Dr. Rodolphe Devillers, graduate officer (Geography), who leads an admissions committee. General MUN advice, not specific to Software Engineering. Summary of the transcript:
+
+**Purpose:** explain why you are applying to this program and why you are a good candidate.
+
+**Possible content:** earlier studies; related employment; related publications; relevant extracurricular activities; your interest in the field; how the program helps your career goals.
+
+**Tip 1: tailor it to this application.**
+- Don't recycle much text from another university's statement.
+- Research the program: courses, instructors, unique focus or structure, resources, graduate careers, professors and projects.
+- Be specific about what draws you here.
+
+**Tip 2: make it "just right".**
+- Length: about **600 to 1,000 words**, unless a program requires otherwise.
+- Avoid vague lines such as praising the reputation or wanting an intellectual challenge.
+- Show focus but also some flexibility; a very narrow interest may look like a poor fit.
+- For research programs, summarise a proposal; don't paste it (not relevant to this course-based degree).
+
+**Tip 3: check the writing.**
+- The committee also reads it as a sample of your writing.
+- Check typos, grammar, clear sentences and logical order. Poor writing can sink a strong file.
+- Proofread and ask other people to review it.
+
+### Draft plan (our suggestion, not a MUN rule)
+
+- 700 to 900 words, within two pages.
+- Why software engineering; one or two projects with your own part and the result; the skill gap the courses fill (design, verification, algorithms); why a course-based program with a capstone suits the goal; career goal.
+- Don't frame it around a research thesis.
+
+## Other MUN application videos
+
+**[Applying to graduate school: key points](https://www.youtube.com/watch?v=hmkyh--jqjk)** (Dr. Amanda Bittner, Political Science):
+- Know why you want the degree and what you want to do afterwards.
+- Choose programs that fit your interests; check requirements, tests, cost and location.
+- Start two to three months before the deadline. Include every required document, since a missing one can lead to rejection, and follow up yourself.
+- Don't email the program with questions the website already answers.
+
+**[Reference letters: who do you ask?](https://www.youtube.com/watch?v=4vub1rBaDoI)** (Dr. Danine Farquharson, Associate Dean of Graduate Studies):
+- Ask people who know your academic work well, ideally who taught you in more than one class with high grades.
+- Ask early and formally: who you are, course, term, grade, number of letters, deadlines.
+- After they agree, thank them and send a table of programs, deadlines and submission steps.
+- Keep backup referees. Check about four working days before each deadline and remind only once.
 
 ## Program
 
@@ -72,13 +117,14 @@ No official course descriptions were found. The only outline read is [ENGI 9874,
 - A four-year bachelor's degree (or equivalent) in computer science, computer engineering or a related area, normally at least second class.
 - Admission is limited and competitive, based on overall academic performance. No minimum GPA is stated in section 8.7 or on the program pages.
 - English: the main program page points to the **higher** requirement. The apply page's higher tier is IELTS Academic 7, TOEFL 4.5 (new scale) or 92 (old scale), Duolingo 125, or PTE 58 in each skill. Prior study in English can give an exemption, possibly with a Medium of Instruction Letter.
+- The [General Regulations 4.1](https://www.mun.ca/university-calendar/school-of-graduate-studies/school-of-graduate-studies/4/1/) (read only as a tool summary) give a lower TOEFL figure (80 internet-based) and list no IELTS score. Confirm the score with gradapply@mun.ca before booking a test.
 - In the program: at least 65% in every course.
 
 ## Application
 
 - Apply at apply.mun.ca and choose the course route. Fee: CAD 60 (Canadian) or CAD 120 (international), non-refundable.
 - Needed: Statement of Interest, CV, transcript(s), two reference letters (academic or professional), self-declared average, and English proof if required.
-- Deadlines for Fall: **April 1** (international), **May 1** (Canadian). The pages give no year; for Fall 2027 this means 2027.
+- **Fall 2027 deadlines: April 1, 2027** (international), **May 1, 2027** (Canadian). The pages give month and day only.
 - The apply page says Fall 2027 applications opened in September 2026. Send referees their requests early.
 
 ## Cost and funding
@@ -103,17 +149,12 @@ A course-based program needs no supervisor, so naming faculty is optional. Name 
 
 Current course instructors are not confirmed.
 
-## Writing the SOP (our suggestion, not a MUN rule)
-
-- Aim for about 600 to 900 words, within two pages, unless the application form says otherwise.
-- Cover: why software engineering; one or two projects with your own part and the result; the skill gap the courses fill (design, verification, algorithms); why a course-based program with a capstone suits your goal; career goal.
-- This is a course-based degree, so don't frame it around a research thesis.
-
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the SOP, currently a skeleton with `[PLACEHOLDER]` markers.
+- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, currently a skeleton with `[PLACEHOLDER]` markers. Intake is set to Fall 2027.
 
 ## Open items
 
-- Needed from the user: degree, university, year and GPA; two or three projects or jobs with results; career goal; intake term; Canadian or international applicant; English test or exemption.
-- Check the application form for a length limit on the Statement of Interest.
+- Needed from the user: degree, university, year and GPA; two or three projects or jobs with results; career goal; Canadian or international applicant; English test or exemption.
+- Check the application form for a character limit on the Statement of Interest.
+- Not collected: special and ancillary fee amounts, official course descriptions, current course instructors.
