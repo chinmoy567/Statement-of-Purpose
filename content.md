@@ -46,10 +46,10 @@ Recheck before submitting. None of the pages read gave an SOP word or page limit
 
 ## Files
 
-- `sop.tex`: master template.
+- `templates/sop.tex`: blank master template.
 - `SOP/<University>/`: one tailored `.tex` and `.pdf` per university. Currently skeletons with `[PLACEHOLDER]` markers.
 - `.claude/CLAUDE.md`: working rules (recompile, commit, push).
-- `build/`: LaTeX auxiliary files only.
+- `build/`: LaTeX auxiliary files only; ignored by Git.
 
 ## Status and open items
 
