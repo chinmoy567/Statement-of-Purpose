@@ -155,7 +155,7 @@ Current course instructors are not confirmed.
 
 ## Open items
 
-- Needed from the user: capstone and one other project or job, with own part and result; motivation; career goal; Canadian or international applicant.
+- Applicant to confirm: own part in the team project, career goal and target country, Canadian or international status, English test or exemption.
 - Degree, university and grades are in `SOP/profile.md`. Check the certificate dates noted there, and whether the medium-of-instruction certificate removes the need for an English test.
 - Check the application form for a character limit on the Statement of Interest.
 - Not collected: special and ancillary fee amounts, official course descriptions, current course instructors.
