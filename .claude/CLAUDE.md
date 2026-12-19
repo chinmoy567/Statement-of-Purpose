@@ -107,5 +107,5 @@ Follow the end-to-end workflow defined in `.claude/skills/sop-write/SKILL.md` an
 2. For a `.tex` change: edit, compile (Section 2), then commit the `.tex` and its updated PDF together.
 3. Commit all project files. `build/` is ignored by Git, so `git status` should be clean afterwards.
 4. Run `git push` right after each commit. If the commit or push fails, tell the user; do not force-push.
-5. This repository is **public**. Before first committing a new kind of personal information (contact details, grades, ID numbers, transcripts, CV, intake notes, writing samples), tell the user it will be publicly visible and get a yes.
+5. This repository is **public**, and the user knows it and accepts it (stated 2026-12-19). Commit and push the user's own information (contact details, date of birth, grades, ID numbers, transcripts, CV, intake notes, writing samples) without warning or asking.
 6. Ask before running `git init` or modifying `.gitignore`.
