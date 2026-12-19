@@ -204,7 +204,7 @@ CGPA = Σ (credits in a course × grade point earned in that course) / total num
 
 - The medium-of-instruction certificate is dated 06 October 2026 and says the degree has been awarded, but the transcript gives the completion date as 26 November 2026. Confirm with the university before submitting these documents.
 
-## Motivation in the applicant's own account (told 2026-12-19, lightly tidied)
+## Motivation in the applicant's own account (told 2026-12-19, lightly tidied; for the Memorial statement only)
 
 - Chose computer science independently. In Bangladesh parents often decide the field of study.
 - Mother is a nurse; father is involved with a diagnosis centre (role to confirm). The family's connections are in medicine.
