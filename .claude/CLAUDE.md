@@ -6,7 +6,7 @@ This repository is a self-contained **LaTeX + Claude Code** workspace for resear
 
 ## 0. Project Context File
 
-`content.md` (workspace root) holds the university links, verified program facts, file layout and open items. **Read it whenever you need context, and update it whenever any of these change.** Keep personal details out of it.
+`SOP/content.md` holds the university links, verified program facts, file layout and open items. **Read it whenever you need context, and update it whenever any of these change.** Keep personal details out of it.
 
 ---
 
