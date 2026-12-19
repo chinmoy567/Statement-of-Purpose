@@ -4,9 +4,9 @@ This repository is a self-contained **LaTeX + Claude Code** workspace for resear
 
 ---
 
-## 0. Project Context File
+## 0. University Context Files
 
-`SOP/content.md` holds the university links, verified program facts, file layout and open items. **Read it whenever you need context, and update it whenever any of these change.** Keep personal details out of it.
+Each university folder has its own `SOP/<University>/content.md` with that university's links, verified facts and open items. **Read it before working on that university's SOP, and update it whenever any of these change.** Keep personal details out of it.
 
 ---
 
