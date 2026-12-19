@@ -1,0 +1,107 @@
+% ============================================================================
+% Statement of Purpose: University of Calgary
+% ============================================================================
+% Paper size: US Letter by default. Switch to `a4paper` if required by the
+% target university or program.
+\documentclass[11pt, letterpaper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[
+  margin=1in,
+  top=0.95in,
+  bottom=0.95in,
+  headheight=18pt,
+  headsep=14pt,
+  footskip=24pt
+]{geometry}
+\usepackage{xcolor}
+\usepackage[
+  colorlinks=true,
+  linkcolor=AccentColor,
+  urlcolor=AccentColor,
+  citecolor=AccentColor
+]{hyperref}
+
+% --- Applicant & Target Metadata (Update before compiling) ------------------
+\newcommand{\ApplicantName}{Chinmoy Sarkar}
+\newcommand{\ApplicantEmail}{chinmoy6667@gmail.com}
+\newcommand{\TargetProgram}{MEng Software (Electrical and Computer Engineering)}
+\newcommand{\TargetUniversity}{University of Calgary}
+\newcommand{\IntakeTerm}{[Intake Term, e.g., Fall 2027]}
+
+% --- Typography & Color Palette ---------------------------------------------
+\definecolor{AccentColor}{RGB}{32, 58, 96}
+\definecolor{MutedText}{RGB}{95, 102, 112}
+\definecolor{RuleColor}{RGB}{205, 212, 220}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.65em}
+\linespread{1.15}
+
+\hypersetup{
+  pdftitle={Statement of Purpose - \ApplicantName},
+  pdfauthor={\ApplicantName},
+  pdfsubject={Application for \TargetProgram\ at \TargetUniversity}
+}
+
+% --- Subtle Running Header & Footer (Pure LaTeX, zero extra packages) -------
+\makeatletter
+\newcommand{\ps@sop}{%
+  \renewcommand{\@oddhead}{%
+    \parbox{\textwidth}{%
+      {\small\color{MutedText}\ApplicantName\hfill\TargetUniversity}\\[-0.35em]
+      {\color{RuleColor}\rule{\textwidth}{0.4pt}}%
+    }%
+  }%
+  \renewcommand{\@evenhead}{\@oddhead}%
+  \renewcommand{\@oddfoot}{\hfil{\small\color{MutedText}Page \thepage\ of \pageref*{LastPage}}\hfil}%
+  \renewcommand{\@evenfoot}{\@oddfoot}%
+}
+\newcommand{\ps@sopfirst}{%
+  \renewcommand{\@oddhead}{}%
+  \renewcommand{\@evenhead}{}%
+  \renewcommand{\@oddfoot}{\hfil{\small\color{MutedText}Page \thepage\ of \pageref*{LastPage}}\hfil}%
+  \renewcommand{\@evenfoot}{\@oddfoot}%
+}
+\makeatother
+
+\pagestyle{sop}
+\AtEndDocument{\label{LastPage}}
+
+% --- Document Body ----------------------------------------------------------
+\begin{document}
+\thispagestyle{sopfirst}
+
+% Title Block
+\begin{flushleft}
+  {\LARGE\bfseries\color{AccentColor} Statement of Purpose}\\[0.3em]
+  {\normalsize\color{MutedText}\ApplicantName\ $\cdot$ \ApplicantEmail}\\[0.15em]
+  {\normalsize\color{MutedText}\TargetProgram}\\[0.15em]
+  {\normalsize\color{MutedText}\TargetUniversity\ (\IntakeTerm)}
+\end{flushleft}
+\vspace{-0.3em}
+{\color{RuleColor}\hrule height 0.75pt}
+\vspace{0.8em}
+
+% Verified 2026-12-19:
+% Official pages: no statement requirement or word limit stated; the grad page lists no references or work samples.
+% Check in the application portal whether a statement can be uploaded.
+% Software specialization requires a four-year bachelor's degree in engineering (Academic Calendar).
+% https://grad.ucalgary.ca/future-students/explore-programs/electrical-and-computer-engineering-meng-software-course
+% https://schulich.ucalgary.ca/electrical-computer/programs/graduate/master-engineering-course-based-software
+% https://calendar.ucalgary.ca/programs/ENECMENG/admissions-cMwRI
+
+[PLACEHOLDER: Opening -- the professional software skill or engineering problem that brings you to a course-based MEng.]
+
+[PLACEHOLDER: Your engineering degree and strongest project -- your own contribution, tools, and a real result.]
+
+[PLACEHOLDER: Work, internship or team experience -- how you plan, test and deliver software with others.]
+
+The Software Specialization at the Schulich School of Engineering appeals to me as a course-based route that covers subjects such as agile software engineering and advanced software testing and includes a team design project. [PLACEHOLDER: Say which of these you need and why. State whether you want the internship stream, and your background: software/computer engineering or another engineering field.]
+
+[PLACEHOLDER: Goals -- target job and industry after graduation, and how the MEng gets you there.]
+
+\end{document}
