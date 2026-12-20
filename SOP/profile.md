@@ -215,3 +215,5 @@ CGPA = Σ (credits in a course × grade point earned in that course) / total num
 - Feels a software engineering master's will help with this.
 - Pharmacy software: built as freelance work; the client still uses it.
 - At DOT-iT (the company joined): college management software for a college (name heard as "Kuala Biggan College", spelling to confirm), and portfolio sites for several doctors.
+- Learning style (told 2026-12-20): at first tried to learn every fundamental and all code deeply; later found not all of it is needed. Now learns some basics, implements, finds the fault after mistakes, implements again.
+- Long-term goal (told 2026-12-20): small e-commerce company, grown into a marketplace like Daraz. Replaces the fintech goal.
