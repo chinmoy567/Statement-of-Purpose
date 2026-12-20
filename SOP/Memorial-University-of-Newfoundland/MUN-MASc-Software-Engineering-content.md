@@ -32,10 +32,10 @@ The only written guidance on the [apply page](https://www.mun.ca/become/graduate
 |---|---|---|
 | Word count | None written. MUN's video says about 600 to 1,000 words unless a program says otherwise | 700 to 900 words |
 | Character or page limit | None published | Two pages at most |
-| Font and text size | None published | Times (TeX Gyre Termes) 12 pt, black only, bold on the title only |
+| Font and text size | None published | Times (TeX Gyre Termes) 12 pt, black only, bold on the title and section headings (requested 2026-12-21) |
 | Spacing, margins, paper size | None published | 1.5 spacing, 1 inch, US Letter |
 | File format | Not stated. It is called a "section" of the online application, so it may be a typed text box | PDF, plus plain text ready to paste |
-| Prompt or headings | None published | No headings |
+| Prompt or headings | None published | Eight numbered bold section headings (requested 2026-12-21) |
 
 The "What we use" column is our choice, not a MUN rule.
 
