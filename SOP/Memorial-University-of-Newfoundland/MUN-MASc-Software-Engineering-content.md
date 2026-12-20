@@ -32,8 +32,8 @@ The only written guidance on the [apply page](https://www.mun.ca/become/graduate
 |---|---|---|
 | Word count | None written. MUN's video says about 600 to 1,000 words unless a program says otherwise | 700 to 900 words |
 | Character or page limit | None published | Two pages at most |
-| Font and text size | None published | 11 pt |
-| Spacing, margins, paper size | None published | 1.15 spacing, 1 inch, US Letter |
+| Font and text size | None published | Times (TeX Gyre Termes) 12 pt, black only, a few key terms in bold |
+| Spacing, margins, paper size | None published | 1.5 spacing, 1 inch, US Letter |
 | File format | Not stated. It is called a "section" of the online application, so it may be a typed text box | PDF, plus plain text ready to paste |
 | Prompt or headings | None published | No headings |
 
@@ -178,6 +178,7 @@ Current course instructors are not confirmed.
 - `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, a full draft with no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names Dr. Czarnuch (human detection and tracking; see [personal site](https://www.engr.mun.ca/~sczarnuch/), which looks dated) and elective AI 6001. It is over the length target on purpose; the applicant will trim it later.
 - `MUN-MASc-Software-Engineering-demo.tex` and `.pdf` (2026-12-20): shorter demo version within the length target, same format and facts.
 - 2026-12-20: a new web search found no official word limit or format rule for this program.
+- 2026-12-20: at 12 pt and 1.5 spacing the demo is 2 pages and the full statement is 3, so submit the demo or trim the full one.
 
 ## Open items
 
