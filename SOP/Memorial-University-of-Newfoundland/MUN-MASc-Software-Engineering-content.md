@@ -175,10 +175,9 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `MUN-MASc-Software-Engineering.pdf`: the Statement of Interest, a full draft with no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names Dr. Czarnuch (human detection and tracking; see [personal site](https://www.engr.mun.ca/~sczarnuch/), which looks dated) and elective AI 6001. It is over the length target on purpose; the applicant will trim it later.
-- `MUN-MASc-Software-Engineering-demo.tex` and `.pdf` (2026-12-20): shorter demo version within the length target, same format and facts.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, 730 words, 2 pages, no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names Dr. Czarnuch (human detection and tracking; see [personal site](https://www.engr.mun.ca/~sczarnuch/), which looks dated).
+- The longer 3-page version was replaced on 2026-12-20 and is in Git history (commit `ee8138f`).
 - 2026-12-20: a new web search found no official word limit or format rule for this program.
-- 2026-12-20: at 12 pt and 1.5 spacing the demo is 2 pages and the full statement is 3, so submit the demo or trim the full one.
 
 ## Open items
 
