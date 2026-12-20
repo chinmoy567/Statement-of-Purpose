@@ -222,3 +222,4 @@ CGPA = Σ (credits in a course × grade point earned in that course) / total num
 - Also did much freelance work while studying at BAIUST (told 2026-12-20).
 - While studying, worked with many companies in Bangladesh, India and Dubai (told 2026-12-20; company names to confirm), also as a member of their teams.
 - Always had a soft spot for building software: big systems, things from scratch, combining many parts into a product (told 2026-12-20).
+- Rescue robot (told 2026-12-21): team project; built both hardware and software myself. Teammates helped only with documentation and funding.
