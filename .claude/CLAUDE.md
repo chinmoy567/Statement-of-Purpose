@@ -99,6 +99,10 @@ Follow the end-to-end workflow defined in `.claude/skills/sop-write/SKILL.md` an
 
 ---
 
+**Write everything; trim only when told.** While writing or updating an SOP, add everything the user tells you. Ignore word and page limits, and do not delete, shorten or condense any existing sentence. Trim only when the user asks for it. This overrides the word-limit steps in Sections 2 and 3 until then.
+
+---
+
 ## 5. Version Control Rules (Strict)
 
 **Every single change, however small, is committed and then pushed immediately.** The user has given standing permission for this; do not ask each time.
