@@ -47,46 +47,16 @@
   pdfsubject={Application for \TargetProgram\ at \TargetUniversity}
 }
 
-% --- Subtle Running Header & Footer (Pure LaTeX, zero extra packages) -------
-\makeatletter
-\newcommand{\ps@sop}{%
-  \renewcommand{\@oddhead}{%
-    \parbox{\textwidth}{%
-      {\small\color{MutedText}\ApplicantName\hfill\TargetUniversity}\\[-0.35em]
-      {\color{RuleColor}\rule{\textwidth}{0.4pt}}%
-    }%
-  }%
-  \renewcommand{\@evenhead}{\@oddhead}%
-  \renewcommand{\@oddfoot}{\hfil{\small\color{MutedText}Page \thepage\ of \pageref*{LastPage}}\hfil}%
-  \renewcommand{\@evenfoot}{\@oddfoot}%
-}
-\newcommand{\ps@sopfirst}{%
-  \renewcommand{\@oddhead}{}%
-  \renewcommand{\@evenhead}{}%
-  \renewcommand{\@oddfoot}{\hfil{\small\color{MutedText}Page \thepage\ of \pageref*{LastPage}}\hfil}%
-  \renewcommand{\@evenfoot}{\@oddfoot}%
-}
-\makeatother
-
-\pagestyle{sop}
-\AtEndDocument{\label{LastPage}}
+% --- No running header, footer or page numbers -------------------------------
+\pagestyle{empty}
 
 % --- Document Body ----------------------------------------------------------
 \begin{document}
-\thispagestyle{sopfirst}
 
 % Title Block
 \begin{center}
   {\LARGE\bfseries\color{AccentColor} Statement of Interest}
 \end{center}
-\vspace{-0.6em}
-\begin{flushleft}
-  {\normalsize\color{MutedText}\ApplicantName\ $\cdot$ \ApplicantEmail}\\[0.15em]
-  {\normalsize\color{MutedText}\TargetProgram}\\[0.15em]
-  {\normalsize\color{MutedText}\TargetUniversity\ (\IntakeTerm)}
-\end{flushleft}
-\vspace{-0.3em}
-{\color{RuleColor}\hrule height 0.75pt}
 \vspace{0.8em}
 
 % Verified 2026-12-19:
