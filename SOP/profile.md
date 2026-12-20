@@ -217,3 +217,4 @@ CGPA = Σ (credits in a course × grade point earned in that course) / total num
 - At DOT-iT (the company joined): college management software for a college (name heard as "Kuala Biggan College", spelling to confirm), and portfolio sites for several doctors.
 - Learning style (told 2026-12-20): at first tried to learn every fundamental and all code deeply; later found not all of it is needed. Now learns some basics, implements, finds the fault after mistakes, implements again.
 - Long-term goal (told 2026-12-20): small e-commerce company, grown into a marketplace like Daraz. Replaces the fintech goal.
+- Gap (told 2026-12-20): entered college 2018; HSC 2020 cancelled by COVID-19, result 2021 from previous results; admitted to BAIUST October 2022. Had first wanted medicine. In the gap father gave a computer; freelanced in video editing and graphic design, learned PHP and WordPress websites, then decided on a CS degree.
