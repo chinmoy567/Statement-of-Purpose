@@ -80,6 +80,8 @@ The hard part was safety. The link to the operator can drop, and the programs on
 
 The most useful lesson came from a mistake. All 146 of my unit tests passed, but they tested my own model of the firmware, and that model behaved differently from the real firmware in two ways. One was the exact moment the safety timer trips. I found this only when I compiled the unchanged firmware against a test stub on a computer. So a passing test suite told me about my model, not about the program on the robot. My results also have limits: I measured when drive was removed, not when the wheels stopped. I want to learn how to state such requirements precisely and how to verify them properly.
 
+I am also writing two papers with my classmates. The first is a systematic review of 39 recent papers on rescue robots, and I am a co-author. It found that fully autonomous robots are tested in the real world in only 7.4\% of cases, so most of these systems are not checked outside simulation. The second paper is about my robot, and it reports the stop and watchdog trials above. Both papers are still in preparation, and neither is published yet.
+
 Outside work, I had many Markdown files full of diagrams and wanted to edit them visually, so I built a web application that extracts Mermaid and ASCII diagrams from those files and makes them editable. I have also worked with LLM APIs, AI agents and retrieval-augmented generation. The output of such systems can change from one run to the next, so I want better methods to test software that depends on them.
 
 \subsection*{\normalsize 4. Professional Experience and Practical Skills}
