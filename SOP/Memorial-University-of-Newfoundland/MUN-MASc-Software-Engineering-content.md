@@ -18,6 +18,14 @@ Found during research:
 - [Graduate Internship Program 2027](https://www.mun.ca/engineering/graduate/graduate-internship-program-2027/)
 - [Research group: Software Engineering and Programming Languages](https://www.mun.ca/engineering/ece/research/research-groups/software-engineering-and-programming-languages/)
 
+## Project sources (for section 3, Academic Projects)
+
+- [Rescue robot code and docs](https://github.com/baiust999/robort-code-from-pi): README, `docs/TEST_REPORT.md`, `docs/SOFTWARE_ARCHITECTURE.md`, `.claude/skills/q1-research-paper-writing/references/project-context.md` (measurements, cost, limits).
+- [Recommendation letters repo](https://github.com/chinmoy567/RECOMENDATION-LATER): the two MUN letters are in `letters/mahmudur-rahman/` and `letters/shakil-mahmud/`.
+- **Do not repeat the letters.** They already cover: rescue use, laptop driving over Wi-Fi, camera, gas/temperature/location, screen and speaker with tap-to-answer, person detection, map marks, repeating voice message, password, restart after crash, setup guide, 2-second motor stop, team of three and self-funded.
+- **Unique to the SOP:** measured trials (30 and 30), the 146 passing tests that tested a model, not the firmware (two differences found by compiling the real firmware against a stub), the Arduino-level stop independent of the Pi, the watchdog restarting frozen programs, the honest limit (drive removal measured, not wheel stop), and the cost (37,158 BDT, about 310 USD, receipts; recheck the exchange rate before submitting).
+- Style requested 2026-12-21: simple, easy English.
+
 ## The Statement of Interest (MUN's name for the SOP)
 
 **Applicant's target intake: Fall 2027.**
