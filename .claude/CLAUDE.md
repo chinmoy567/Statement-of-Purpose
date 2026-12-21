@@ -103,7 +103,7 @@ Follow the end-to-end workflow defined in `.claude/skills/sop-write/SKILL.md` an
 
 ---
 
-**Paragraph and page rule (applies to every SOP, outline and draft).**
+**Paragraph and page rule (STRICT; applies to every SOP, outline and draft).**
 1. Each paragraph holds one set of related information, and everything about that topic goes in that one paragraph.
 2. Inside a paragraph, information runs in chronological order (earliest to latest).
 3. Each page carries only one argument. Do not mix arguments on a page; start a new page for a new argument.
