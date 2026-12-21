@@ -210,11 +210,11 @@ CGPA = Σ (credits in a course × grade point earned in that course) / total num
 - Mother is a nurse; father is involved with a diagnosis centre (role to confirm). The family's connections are in medicine.
 - Preferred practical work to theory. Aimed for top lab results and to be the most technical person in the batch and university.
 - Built much of the software the university needed (which systems: to confirm).
-- Freelance work: pharmacy and medicine business software (inventory, sales), which the clients use; also several e-commerce systems.
+- Freelance work: inventory and sales software for many pharmacy businesses (told 2026-12-21; clients still use it); also many e-commerce platforms that business owners use. Do not name technologies in the SOP (told 2026-12-21).
 - Spends most days designing software: talking with clients and discussing with team members how to build it.
 - Feels a software engineering master's will help with this.
 - Pharmacy software: built as freelance work; the client still uses it.
-- At DOT-iT (the company joined): college management software for a college (name heard as "Kuala Biggan College", spelling to confirm), and portfolio sites for several doctors.
+- At DOT-iT (joined June 2026 as a software engineer intern, told 2026-12-21; the letters say he later became a permanent engineer): software for study abroad agencies (daily office tasks); college management software for a large Cumilla college, the SOP leaves it unnamed (web search found only a possible match, Cumilla Biggan (Science) College, unconfirmed); earlier note: a college (name heard as "Kuala Biggan College", spelling to confirm), and portfolio sites for several doctors.
 - Learning style (told 2026-12-20): at first tried to learn every fundamental and all code deeply; later found not all of it is needed. Now learns some basics, implements, finds the fault after mistakes, implements again.
 - Long-term goal (told 2026-12-20): small e-commerce company, grown into a marketplace like Daraz. Replaces the fintech goal.
 - Gap (told 2026-12-20): entered college 2018; HSC 2020 cancelled by COVID-19, result 2021 from previous results; admitted to BAIUST October 2022. Had first wanted medicine. In the gap father gave a computer; freelanced in video editing and graphic design, learned PHP and WordPress websites, then decided on a CS degree.
