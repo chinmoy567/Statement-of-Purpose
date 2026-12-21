@@ -45,3 +45,5 @@ Principles:
 - Each university gets its own version.
 - The applicant should read the final text aloud and recognize their own voice. They must be able to defend every line in an interview.
 - No one can guarantee admission; the aim is the strongest honest case.
+
+**Structure rule:** one paragraph per topic, with all its information inside it in chronological order; one page carries only one argument; keep everything organized (see CLAUDE.md, Paragraph and page rule).

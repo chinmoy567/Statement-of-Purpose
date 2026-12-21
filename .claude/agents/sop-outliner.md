@@ -14,3 +14,5 @@ Process:
 5. Save to `sop/03-outline.md`.
 
 Rules: select the 2-3 strongest experiences instead of listing everything. Each experience must show a different strength. Flag any weak or missing material.
+
+**Structure rule:** one paragraph per topic, with all its information inside it in chronological order; one page carries only one argument; keep everything organized (see CLAUDE.md, Paragraph and page rule).

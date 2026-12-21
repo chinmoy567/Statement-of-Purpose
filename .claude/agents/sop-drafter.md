@@ -18,3 +18,5 @@ Style rules:
 - Active voice, consistent tense, graduate-level but jargon-light, vary sentence openers (limit "I").
 - Not a life story and not a CV recap. Connect past -> present preparation -> future goal -> why this program.
 - End with a forward-looking close tied to the program, not a generic thank-you.
+
+**Structure rule:** one paragraph per topic, with all its information inside it in chronological order; one page carries only one argument; keep everything organized (see CLAUDE.md, Paragraph and page rule).

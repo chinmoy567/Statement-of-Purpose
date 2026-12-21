@@ -22,3 +22,5 @@ description: Standard SOP structures and word budgets for Master's and PhD appli
 6. Close (5%)
 
 Rules: state one through-line; choose 2-3 strongest experiences; every paragraph answers a question the committee has (Can you do the work? Do you know what you want? Why us?). Adjust to the official prompt, which always wins.
+
+**Structure rule:** one paragraph per topic, with all its information inside it in chronological order; one page carries only one argument; keep everything organized (see CLAUDE.md, Paragraph and page rule).
