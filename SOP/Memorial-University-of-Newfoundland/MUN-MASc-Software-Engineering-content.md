@@ -42,6 +42,9 @@ Found during research:
 
 - 2026-12-22: applicant approved a new section 6 built on the program's structure (joint delivery, software focus, core courses, the robot's unverified stop, Dr. Czarnuch, internship, one capstone line). Cost and C-RISE are left out of the statement. No current search-and-rescue project by Dr. Czarnuch was found; do not imply one.
 
+- 2026-12-22 (latest): section 6 is 130 words at the applicant's request: software specialisation, four core courses, rescue robot stack (Pi, Arduino, React dashboard; checked in repo), capstone, two electives (database; services and cloud computing), software engineer. Dr. Czarnuch and the internship are no longer in section 6.
+- To check: section 3 says the robot makes its own Wi-Fi, but the repo README says the Pi and laptop join the same Wi-Fi network. Applicant to confirm.
+
 ## The Statement of Interest (MUN's name for the SOP)
 
 **Applicant's target intake: Fall 2027.**
