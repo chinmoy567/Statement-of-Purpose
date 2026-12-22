@@ -38,6 +38,7 @@ Found during research:
 - Applicant asked 2026-12-22 to remove the diagram web app from the statement completely; do not add it back.
 - Style requested 2026-12-21: simple, easy English.
 - 2026-12-22: section 5 (Why This Master's Program?) shortened to 120 words at the applicant's request, keeping every point.
+- 2026-12-22: section 6 (Why This University?) rewritten at the applicant's request: at most 110 words, simple English, no course list, with a clear reason for choosing MUN. Reason used: the Faculty page says the program has an increased focus on software engineering and less on hardware, digital design and communications (rechecked 2026-12-22).
 
 ## The Statement of Interest (MUN's name for the SOP)
 
