@@ -30,6 +30,7 @@ Found during research:
 - Diagram web app (repo https://github.com/chinmoy567/Markdown-Diagram-Extraction-and-Editable-Diagram-Web-App, checked 2026-12-21): Next.js/React/React Flow; runs in the browser, nothing uploaded; extracts Mermaid and ASCII diagrams from Markdown and makes them editable, exports SVG/PNG/PDF. Applicant says he built it alone and that it is live and hosted for many users (live URL not in the repo; add it here when known).
 - IELTS app (stated 2026-12-21): applicant is building it completely alone; users can practice and take tests for all IELTS modules; to be published very soon for many users. Not yet live; recheck status before submitting.
 - Freelance products (stated 2026-12-22): the pharmacy inventory and sales software and the e-commerce platforms were built for local clients, not international ones.
+- DOT-iT role (stated 2026-12-22): joined as software engineer intern in June 2026; became a permanent software engineer there after completing the degree. Recommendation letters or CV must match.
 - Style requested 2026-12-21: simple, easy English.
 
 ## The Statement of Interest (MUN's name for the SOP)
