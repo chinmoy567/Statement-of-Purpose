@@ -12,5 +12,5 @@ I chose Memorial because its courses match how I like to learn. I want to learn 
 
 After graduation, I want to work as a software engineer at BJIT or Brain Station 23 in Dhaka, because these companies work on very big and complex software. In the future, I want to build my own software company and publish applications such as my IELTS app, web applications like the popular iLovePDF, small SaaS apps and more.
 
-My degree and client work have prepared me for this program. At Memorial, I want to learn to build and test software well.
+My degree and client work have prepared me for this program. I learned a lot by building real software. At Memorial, I want to learn to design and test software well. This will help me in my job and in my own company. I look forward to learning through projects.
 
