@@ -37,6 +37,7 @@ Found during research:
 - IELTS app (stated 2026-12-22): to be launched very soon as a SaaS application.
 - Applicant asked 2026-12-22 to remove the diagram web app from the statement completely; do not add it back.
 - Style requested 2026-12-21: simple, easy English.
+- 2026-12-22: section 5 (Why This Master's Program?) shortened to 120 words at the applicant's request, keeping every point.
 
 ## The Statement of Interest (MUN's name for the SOP)
 
@@ -195,7 +196,7 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 4 pages, no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names Dr. Czarnuch (human detection and tracking; see [personal site](https://www.engr.mun.ca/~sczarnuch/), which looks dated) and elective AI 6001.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 3 pages, no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names Dr. Czarnuch (human detection and tracking; see [personal site](https://www.engr.mun.ca/~sczarnuch/), which looks dated) and elective AI 6001.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
 - [Review-Paper-Project](https://github.com/chinmoy567/Review-Paper-Project) (given 2026-12-22) is a different, larger draft pipeline (100+ papers). The SOP uses the 39-paper review only; applicant to confirm.
