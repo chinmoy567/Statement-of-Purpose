@@ -34,6 +34,7 @@ Found during research:
 - Applicant asked 2026-12-22 to leave the doctors' websites out of section 4.
 - Applicant asked 2026-12-22: present the diagram web app only as a personal project (no 'live for many users' claim, no mention of ASCII; applicant said 'I didn't build any ASCII diagram', which differs from the repo description above, so confirm before naming that feature). IELTS app: for exam candidates, practice and tests for every module, like computer-delivered IELTS; launching very soon.
 - Stated 2026-12-22: the Cumilla Biggan College system and the study abroad agency software were built by a DOT-iT team that included the applicant, not by the applicant alone.
+- IELTS app (stated 2026-12-22): to be launched very soon as a SaaS application.
 - Style requested 2026-12-21: simple, easy English.
 
 ## The Statement of Interest (MUN's name for the SOP)
