@@ -36,7 +36,6 @@ Found during research:
 - Stated 2026-12-22: the Cumilla Biggan College system and the study abroad agency software were built by a DOT-iT team that included the applicant, not by the applicant alone.
 - IELTS app (confirmed by the applicant 2026-12-22): still being built, not completed; to be launched soon as a SaaS application. Never write that it is built or live until they say so.
 - Applicant asked 2026-12-22 to remove the diagram web app from the statement completely; do not add it back.
-- 2026-12-22: applicant asked not to mention short-term or long-term goals. The goals paragraph was replaced with what they bring to the program, merged with the closing lines. Do not add the goals back.
 - Style requested 2026-12-21: simple, easy English.
 - 2026-12-22: section 5 (Why This Master's Program?) shortened to 120 words at the applicant's request, keeping every point.
 - 2026-12-22: section 6 (Why This University?) rewritten at the applicant's request: at most 110 words, simple English, no course list, with a clear reason for choosing MUN. Reason used: the Faculty page says the program has an increased focus on software engineering and less on hardware, digital design and communications (rechecked 2026-12-22).
@@ -210,8 +209,8 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 738 words (counted 2026-12-22), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
-- `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 4,300 characters). Regenerate it after every `.tex` change.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 764 words (counted 2026-12-22), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 4,400 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
 - [Review-Paper-Project](https://github.com/chinmoy567/Review-Paper-Project) (given 2026-12-22) is a different, larger draft pipeline (100+ papers). The SOP uses the 39-paper review only; applicant to confirm.
