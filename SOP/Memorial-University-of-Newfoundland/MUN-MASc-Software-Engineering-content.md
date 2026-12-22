@@ -46,6 +46,7 @@ Found during research:
 - To check: section 3 says the robot makes its own Wi-Fi, but the repo README says the Pi and laptop join the same Wi-Fi network. Applicant to confirm.
 
 - 2026-12-22 (later): applicant wants section 6 to be about Memorial, not about their own projects. Robot and undergraduate capstone removed from section 6; it now covers program focus, joint faculties, core courses, two electives, projects and team capstone, and the internship (about 130 words).
+- 2026-12-22 (newest, replaces the section 6 notes above): applicant does not want website facts repeated (software-over-hardware focus, joint faculties, course list). Section 6 now gives each course type a reason from the applicant's work, then a Memorial-specific reason: Dr. Norvell (correctness, verification) and Dr. Peters (requirements, automated testing). Peters is now Associate Dean Undergraduate and Norvell's page is from 2022; neither is confirmed to teach in the program.
 
 ## The Statement of Interest (MUN's name for the SOP)
 
