@@ -45,6 +45,8 @@ Found during research:
 - 2026-12-22 (latest): section 6 is 130 words at the applicant's request: software specialisation, four core courses, rescue robot stack (Pi, Arduino, React dashboard; checked in repo), capstone, two electives (database; services and cloud computing), software engineer. Dr. Czarnuch and the internship are no longer in section 6.
 - To check: section 3 says the robot makes its own Wi-Fi, but the repo README says the Pi and laptop join the same Wi-Fi network. Applicant to confirm.
 
+- 2026-12-22 (later): applicant wants section 6 to be about Memorial, not about their own projects. Robot and undergraduate capstone removed from section 6; it now covers program focus, joint faculties, core courses, two electives, projects and team capstone, and the internship (about 130 words).
+
 ## The Statement of Interest (MUN's name for the SOP)
 
 **Applicant's target intake: Fall 2027.**
