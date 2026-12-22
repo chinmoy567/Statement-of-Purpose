@@ -190,6 +190,8 @@ Current course instructors are not confirmed.
 
 - `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 4 pages, no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names Dr. Czarnuch (human detection and tracking; see [personal site](https://www.engr.mun.ca/~sczarnuch/), which looks dated) and elective AI 6001.
 - **Do not trim it.** The applicant will trim it later.
+- 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it.
+- [Review-Paper-Project](https://github.com/chinmoy567/Review-Paper-Project) (given 2026-12-22) is a different, larger draft pipeline (100+ papers). The SOP uses the 39-paper review only; applicant to confirm.
 - 2026-12-20: a new web search found no official word limit or format rule for this program.
 
 ## Open items
