@@ -40,6 +40,8 @@ Found during research:
 - 2026-12-22: section 5 (Why This Master's Program?) shortened to 120 words at the applicant's request, keeping every point.
 - 2026-12-22: section 6 (Why This University?) rewritten at the applicant's request: at most 110 words, simple English, no course list, with a clear reason for choosing MUN. Reason used: the Faculty page says the program has an increased focus on software engineering and less on hardware, digital design and communications (rechecked 2026-12-22).
 
+- 2026-12-22: applicant approved a new section 6 built on the program's structure (joint delivery, software focus, core courses, the robot's unverified stop, Dr. Czarnuch, internship, one capstone line). Cost and C-RISE are left out of the statement. No current search-and-rescue project by Dr. Czarnuch was found; do not imply one.
+
 ## The Statement of Interest (MUN's name for the SOP)
 
 **Applicant's target intake: Fall 2027.**
