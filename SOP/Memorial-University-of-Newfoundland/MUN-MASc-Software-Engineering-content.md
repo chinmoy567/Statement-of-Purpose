@@ -31,6 +31,7 @@ Found during research:
 - IELTS app (stated 2026-12-21): applicant is building it completely alone; users can practice and take tests for all IELTS modules; to be published very soon for many users. Not yet live; recheck status before submitting.
 - Freelance products (stated 2026-12-22): the pharmacy inventory and sales software and the e-commerce platforms were built for local clients, not international ones.
 - DOT-iT role (stated 2026-12-22): joined as software engineer intern in June 2026; became a permanent software engineer there after completing the degree. Recommendation letters or CV must match.
+- Applicant asked 2026-12-22 to leave the doctors' websites out of section 4.
 - Style requested 2026-12-21: simple, easy English.
 
 ## The Statement of Interest (MUN's name for the SOP)
