@@ -69,7 +69,7 @@ The only written guidance on the [apply page](https://www.mun.ca/become/graduate
 | Font and text size | None published | Times (TeX Gyre Termes) 12 pt, black only |
 | Spacing, margins, paper size | None published | 1.5 spacing, 1 inch, US Letter |
 | File format | Not stated. It is called a "section" of the online application, so it may be a typed text box | PDF, plus plain text ready to paste |
-| Prompt or headings | None published | PDF has a short title block (STATEMENT OF INTEREST in bold capitals, centred); no section headings; page 2 has a no name or header on either page (applicant asked 2026-12-22; MUN has no rule requiring a name) (added 2026-12-22); the .txt copy has neither |
+| Prompt or headings | None published | Title STATEMENT OF INTEREST in bold capitals, centred; no section headings; no name or header on either page (asked by applicant 2026-12-22; no MUN rule requiring a name found); the .txt copy has no title |
 
 The "What we use" column is our choice, not a MUN rule.
 
