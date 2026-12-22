@@ -53,7 +53,7 @@ Found during research:
 - 2026-12-22 (latest wording for section 6): mostly about why the curriculum is the reason to choose MUN; link own work only lightly; both capstones in one sentence. Mention the rescue robot only in section 3 (removed from sections 6 and 8 at the applicant's request).
 - 2026-12-22: added to section 6 from the applicant: lab and practical work were always their first priority as an undergraduate; many theory courses in the degree were not needed for software work; MUN's program covers what they work on.
 
-- 2026-12-23: introduction = the unchanged 'I am applying...' sentence plus exactly three short sentences giving the main message of the whole statement: (1) learned software by doing, (2) needs to learn proper design, testing and maintenance, (3) why Memorial's program and the career goal. The applicant rejected a version packed with details (robot, DOT-iT, college, pharmacy software): keep project and company details out of the introduction.
+- 2026-12-23: introduction = the unchanged 'I am applying...' sentence plus exactly three short sentences giving the main message of the whole statement: (1) learned software by doing, (2) needs to learn proper design, testing and maintenance, (3) why Memorial's program fits how they learn. The applicant does not want the future goal (job, own company) stated in the introduction; it stays in the goals paragraph. The applicant rejected a version packed with details (robot, DOT-iT, college, pharmacy software): keep project and company details out of the introduction.
 
 ## The Statement of Interest (MUN's name for the SOP)
 
@@ -212,7 +212,7 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 796 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 788 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
 - `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 4700 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
