@@ -219,6 +219,16 @@ Current course instructors are not confirmed.
 - [Review-Paper-Project](https://github.com/chinmoy567/Review-Paper-Project) (given 2026-12-22) is a different, larger draft pipeline (100+ papers). The SOP uses the 39-paper review only; applicant to confirm.
 - 2026-12-20 and 2026-12-22: new web searches (on 2026-12-22 also a re-read of the apply page, both program pages and the Engineering research-student FAQ) found no official word limit or format rule. The apply page only asks that the section be properly completed and points to the video below.
 
+## Review of the statement (2026-12-23)
+
+Full reports: `SOP/06-review.md` (logic, order), `SOP/07-ai-audit.md`, `SOP/09-fact-check.md`, `SOP/teacher-read.md`. The statement itself was not changed.
+
+- Memorial facts rechecked: degree name, course-based, Fall intake, course projects and required team capstone are correct. Algorithms is core; databases (COMP 6908) and cloud computing (COMP 6910) are electives.
+- "Very few of the fully self-driving robots were tested in real conditions" is supported: 2 of 27 fully autonomous papers had a real-world field test (`data/analysis_output.md`, review repo). The 15% figure is for all 39 papers. This replaces finding 4 in `07-ai-audit.md` and the "check the exact count" note in `06-review.md`.
+- Robot limits in its repo: tested only on indoor floors, no rubble trials; tap-to-answer marked `[NOT VERIFIED]` on the physical display (test I29); the Wi-Fi comes from an ordinary router.
+- Both papers are still drafts in their repos; no submission record found.
+- Program English tier (6.5 or 7) is unclear: the 2026-12-23 reading did not find the higher tier on the program page. Ask gradapply@mun.ca.
+
 ## Open items
 
 - Applicant to confirm: Canadian or international status, and English test or exemption.
