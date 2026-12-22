@@ -34,7 +34,7 @@ Found during research:
 - Applicant asked 2026-12-22 to leave the doctors' websites out of section 4.
 - Applicant asked 2026-12-22: present the diagram web app only as a personal project (no 'live for many users' claim, no mention of ASCII; applicant said 'I didn't build any ASCII diagram', which differs from the repo description above, so confirm before naming that feature). IELTS app: for exam candidates, practice and tests for every module, like computer-delivered IELTS; launching very soon.
 - Stated 2026-12-22: the Cumilla Biggan College system and the study abroad agency software were built by a DOT-iT team that included the applicant, not by the applicant alone.
-- IELTS app (stated 2026-12-22): to be launched very soon as a SaaS application.
+- IELTS app (confirmed by the applicant 2026-12-22): still being built, not completed; to be launched soon as a SaaS application. Never write that it is built or live until they say so.
 - Applicant asked 2026-12-22 to remove the diagram web app from the statement completely; do not add it back.
 - Style requested 2026-12-21: simple, easy English.
 - 2026-12-22: section 5 (Why This Master's Program?) shortened to 120 words at the applicant's request, keeping every point.
@@ -43,7 +43,7 @@ Found during research:
 - 2026-12-22: applicant approved a new section 6 built on the program's structure (joint delivery, software focus, core courses, the robot's unverified stop, Dr. Czarnuch, internship, one capstone line). Cost and C-RISE are left out of the statement. No current search-and-rescue project by Dr. Czarnuch was found; do not imply one.
 
 - 2026-12-22 (latest): section 6 is 130 words at the applicant's request: software specialisation, four core courses, rescue robot stack (Pi, Arduino, React dashboard; checked in repo), capstone, two electives (database; services and cloud computing), software engineer. Dr. Czarnuch and the internship are no longer in section 6.
-- To check: section 3 says the robot makes its own Wi-Fi, but the repo README says the Pi and laptop join the same Wi-Fi network. Applicant to confirm.
+- Confirmed by the applicant 2026-12-22: the robot's Raspberry Pi and the laptop join the same Wi-Fi network (the robot does not make its own). Statement corrected.
 
 - 2026-12-22 (later): applicant wants section 6 to be about Memorial, not about their own projects. Robot and undergraduate capstone removed from section 6; it now covers program focus, joint faculties, core courses, two electives, projects and team capstone, and the internship (about 130 words).
 - 2026-12-22 (newest, replaces the section 6 notes above): applicant does not want website facts repeated (software-over-hardware focus, joint faculties, course list). Section 6 now gives each course type a reason from the applicant's work, then a Memorial-specific reason: Dr. Norvell (correctness, verification) and Dr. Peters (requirements, automated testing). Peters is now Associate Dean Undergraduate and Norvell's page is from 2022; neither is confirmed to teach in the program.
@@ -209,7 +209,7 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 751 words (counted 2026-12-22), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 764 words (counted 2026-12-22), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
 - `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 4,400 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
