@@ -48,6 +48,7 @@ Found during research:
 - 2026-12-22 (later): applicant wants section 6 to be about Memorial, not about their own projects. Robot and undergraduate capstone removed from section 6; it now covers program focus, joint faculties, core courses, two electives, projects and team capstone, and the internship (about 130 words).
 - 2026-12-22 (newest, replaces the section 6 notes above): applicant does not want website facts repeated (software-over-hardware focus, joint faculties, course list). Section 6 now gives each course type a reason from the applicant's work, then a Memorial-specific reason: Dr. Norvell (correctness, verification) and Dr. Peters (requirements, automated testing). Peters is now Associate Dean Undergraduate and Norvell's page is from 2022; neither is confirmed to teach in the program.
 - 2026-12-22 (after that): applicant rejected the Norvell/Peters paragraph as AI-sounding and unrelated to them, and deleted the college-system and IELTS sentences from section 6. Do not add them back. A personal reason for choosing MUN is still needed from the applicant.
+- 2026-12-22 (current section 6): applicant gave their real reason for choosing MUN: to learn by doing and applying; they were excited about their undergraduate capstone and MUN's course-based degree also has one. About 120 words, simple English, course types only (capstone is the one course named), then existing work (DOT-iT, IELTS app) tied to the courses.
 
 ## The Statement of Interest (MUN's name for the SOP)
 
