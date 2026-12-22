@@ -50,6 +50,7 @@ Found during research:
 - 2026-12-22 (after that): applicant rejected the Norvell/Peters paragraph as AI-sounding and unrelated to them, and deleted the college-system and IELTS sentences from section 6. Do not add them back. A personal reason for choosing MUN is still needed from the applicant.
 - 2026-12-22 (current section 6): applicant gave their real reason for choosing MUN: to learn by doing and applying; they were excited about their undergraduate capstone and MUN's course-based degree also has one. About 120 words, simple English, course types only (capstone is the one course named), then existing work (DOT-iT, IELTS app) tied to the courses.
 - 2026-12-22 (latest wording for section 6): mostly about why the curriculum is the reason to choose MUN; link own work only lightly; both capstones in one sentence. Mention the rescue robot only in section 3 (removed from sections 6 and 8 at the applicant's request).
+- 2026-12-22: added to section 6 from the applicant: lab and practical work were always their first priority as an undergraduate; many theory courses in the degree were not needed for software work; MUN's program covers what they work on.
 
 ## The Statement of Interest (MUN's name for the SOP)
 
