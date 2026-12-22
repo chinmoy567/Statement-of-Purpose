@@ -209,16 +209,17 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 3 pages, no `[PLACEHOLDER]` markers. Intake is Fall 2027. It names Dr. Czarnuch (human detection and tracking; see [personal site](https://www.engr.mun.ca/~sczarnuch/), which looks dated) and elective AI 6001.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 751 words (counted 2026-12-22), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 4,400 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
 - [Review-Paper-Project](https://github.com/chinmoy567/Review-Paper-Project) (given 2026-12-22) is a different, larger draft pipeline (100+ papers). The SOP uses the 39-paper review only; applicant to confirm.
-- 2026-12-20: a new web search found no official word limit or format rule for this program.
+- 2026-12-20 and 2026-12-22: new web searches (on 2026-12-22 also a re-read of the apply page, both program pages and the Engineering research-student FAQ) found no official word limit or format rule. The apply page only asks that the section be properly completed and points to the video below.
 
 ## Open items
 
 - Applicant to confirm: Canadian or international status, and English test or exemption.
 - Degree, university and grades are in `SOP/profile.md`. Check the certificate dates noted there, and whether the medium-of-instruction certificate removes the need for an English test.
 - Sign in at apply.mun.ca and check whether the Statement of Interest is a text box or an upload, and whether it has a character limit.
-- Recount the words against the 700 to 900 target before submitting.
+- Before submitting, check that the `.txt` copy matches the `.tex`.
 - Not collected: special and ancillary fee amounts, official course descriptions, current course instructors.
