@@ -47,7 +47,7 @@
   pdfsubject={Application for \TargetProgram\ at \TargetUniversity}
 }
 
-% --- Name header from page 2; none on page 1; no page numbers ----
+% --- Name at top right of every page; no page numbers ----
 \usepackage{fancyhdr}
 \pagestyle{fancy}
 \fancyhf{}
@@ -56,7 +56,6 @@
 
 % --- Document Body ----------------------------------------------------------
 \begin{document}
-\thispagestyle{empty}
 
 % Verified 2026-12-19:
 % Official pages: no program-specific prompt or word limit; application has a 'Statement of Interest' section.
@@ -68,8 +67,7 @@
 
 % heading-start (PDF only; leave out of the .txt copy)
 \begin{center}
-  {\large\bfseries Statement of Interest}\\
-  \ApplicantName
+  {\large\bfseries Statement of Interest}
 \end{center}
 % heading-end
 
