@@ -1,155 +1,47 @@
-# Review: Memorial Statement of Interest (MASc in Software Engineering)
 
-Reviewed 2026-12-23. File: `SOP/Memorial-University-of-Newfoundland/MUN-MASc-Software-Engineering.tex`. The statement itself was not changed.
+---
 
-**Verdict: close, but not ready to submit.** The facts are mostly sound and the college software story is a real strength. The main problems are overlap with the recommendation letters, a claim about testing that the robot repo contradicts, and a "why Memorial" paragraph that misses its best course.
+# Revised paragraphs: Academic Motivation and Why Memorial University
 
-Checked against Memorial's live pages, the transcript notes, both letters, and the robot and review repos. Calgary and UNB are still placeholders, so there is nothing to review there yet.
+Written 2026-12-23. These are suggestions. The statement itself was not changed.
 
-| Goals | Preparation | Fit | Voice | Writing | Believability |
-|---|---|---|---|---|---|
-| 4/5 | 4/5 | 3/5 | 3/5 | 3/5 | 3/5 |
+## 1. Academic Motivation
 
-"Ready" means 4 or more in every column.
+Much of my day goes into discussing with clients and teammates what to build and how to design our software's architecture. This work has taught me to understand what clients need and plan around it. The college software taught me what I do not know. Fees, results and student records all use the same data. When we changed one module, another sometimes broke, and we found out only after the college told us. I traced each error, fixed it, and started checking the connected modules by hand before every update. That helped, but it was slow, and I still missed things. I do not yet know how to design a system so that one change does not break another, or how to test all those connections properly. The first is a problem of architecture and design. The second needs proper testing and verification. I also need stronger algorithms, so that my systems keep working well as they grow. A master's would teach me better methods for writing requirements too, which I could use with clients. What I know now is enough to build working systems, but maintaining them, scaling them and making big decisions about them require deeper knowledge. A thesis would keep me on one topic. My work needs all of these subjects, so a course-based degree suits me better.
 
-## Serious flaws: fix these first
+## 2. Why Memorial University
 
-### 1. The robot paragraph repeats the letters
+I chose Memorial because the whole program is about software engineering, which is what I do at work. My computer science degree covered many areas of computing, and only some of them were about this. Software Verification and Validation is a core course at Memorial, and it deals with the problem I described above: finding errors before the client does. Applied Algorithms is also core. I earned an A+ in algorithms at BAIUST, and I would like to go further, because software that is fast with a little data can become slow as the data grows. An elective in databases would help me organise the stock and sales records my clients depend on. Cloud computing would help me run the SaaS apps I plan to publish. In my undergraduate capstone, I did most of the work myself. Memorial's Software Engineering Capstone is a team project, so I would learn to share design and testing with other engineers, as I will have to on larger systems.
 
-| Statement | Letters |
-|---|---|
-| "The internet may be down after a disaster" | "the internet may be down after a disaster" (Dr. Rahman) |
-| "can answer by tapping its screen if they cannot speak" | "can answer by tapping a button if they cannot speak" (Mr. Mahmud) |
+## 3. What changed and why
 
-The laptop, camera, gas readings, automatic stop, team of three and self-funding also appear in the letters. A committee reading all three may think one person wrote them.
+| Before | Now | Why |
+|---|---|---|
+| "I take part in these decisions daily" | Removed | "Much of my day" already says it |
+| "one part... another part" | "one module... another" | It is more exact |
+| "how to test it properly" | "how to test all those connections properly" | The wider claim did not fit the A+ in Software Engineering and the robot tests |
+| Subjects listed at the end | Each subject follows the problem it solves | The reasons now come from your work |
+| "I want to learn this at Memorial" | Removed | The next paragraph covers Memorial |
+| "several subjects... better than a thesis on one topic" | Your work needs all of these subjects | The reason is now practical |
+| "so every student learns to test software properly" | Linked to finding errors before the client does | The old line described the course, not your need |
+| "I would like to go further" with no reason | Adds slow software as data grows | It explains your interest |
+| Databases and cloud computing in one general line | Client records and your SaaS plans | Both come from other parts of your statement |
 
-**Fix:** cut the feature list to two sentences and add something only you can tell. Your research paper (section 6) has an example:
+## 4. Please check these
 
-> My 146 automated tests all passed, but they ran against a software model of the robot's controller, not its real code. When I compiled the real code and compared them, the model was wrong about the safety stop in two ways. I learned that passing tests mean little if they test the wrong thing.
+**Reasons Claude worded for you.** Keep each one only if it is true:
 
-You removed test details on December 22. This one is worth bringing back, because it leads straight to Memorial's verification course. Use it only if you found the problem yourself and can explain it.
+- **Algorithms:** "so that my systems keep working well as they grow" and "can become slow as the data grows". These are general facts, not problems you said you had.
+- **Databases:** linked to the stock and sales records in your pharmacy software.
+- **Cloud computing:** linked to your plan to publish SaaS apps.
+- **Requirements:** "which I could use with clients".
+- **Capstone:** "as I will have to on larger systems", based on your goal of joining BJIT or Brain Station 23.
 
-### 2. "I do not yet know... how to test it properly" is too broad
+**Facts to confirm:**
 
-The public robot repo reports 187 passing tests, and the statement mentions an A+ in Software Engineering. A reader could ask how both are true.
+- **Electives:** databases and cloud computing are listed, but Memorial may not offer them every year.
+- **College name:** the professional experience paragraph names Comilla Bigyan College, so readers will know whose software broke. Ask DOT-iT if that is acceptable, or write "a large college in Cumilla" there.
 
-**Fix:** narrow the gap.
+**Length:** the full statement would go from 943 to 992 words, and a test PDF ran slightly onto a third page. To return to two pages, start by cutting the "A master's would teach me better methods..." sentence.
 
-> I have written automated tests for my robot, but I do not know how to choose what to test in a system with so many connected parts, or how to design it so that a change stays in one place.
-
-### 3. The course that solves your problem is missing
-
-In your story, changing one part breaks another. That is mainly a design problem. **Software Design and Specification (ENGI 9874)** is a core course, but it is never named. Applied Algorithms is named, but it doesn't address the story.
-
-**Fix:** replace the opening of paragraph 6.
-
-> Two of Memorial's core courses match what went wrong with the college software: Software Design and Specification, and Software Verification and Validation. Both are required, so they are the centre of the degree.
-
-The current reason, "the whole program is about software engineering", fits any software engineering master's, including Calgary's. A true personal reason would still help.
-
-### 4. The capstone reason contradicts your work history
-
-You say Memorial's capstone will teach you to share work with other engineers. But paragraph 4 says you joined many companies' teams and built software with your DOT-iT team. "I did most of the work" also appears twice, which can sound like poor teamwork.
-
-**Fix:** say it once, in paragraph 3. In paragraph 6, use this if it's true:
-
-> My teams have been small and had no formal design reviews or shared test plan. Memorial's team capstone would let me practise both.
-
-### 5. Tap-to-answer isn't confirmed on the real robot
-
-The test report says it "has not been checked on the physical display" (test I29), and an early attempt failed. The hardware and field test results are also blank.
-
-**Fix:** test it and record the result, or write "is designed to let them answer by tapping".
-
-### 6. The documents disagree with each other
-
-| Topic | Statement | Letter | Fix |
-|---|---|---|---|
-| Wi-Fi | Robot and laptop join the same network | "works on its own Wi-Fi" | Ask Dr. Rahman to correct it |
-| Robot work | Team of three; they did documentation and funding | "he did all of it himself" | Ask Dr. Rahman to correct it |
-| IELTS app | "I am building" | "He built it by himself" | Agree on one status |
-| Company | DOT-iT | DOT-IT | Use the appointment letter's spelling |
-
-The surname is also "Sarker" on the review paper and "Sarkar" everywhere else.
-
-### 7. A client is named next to its software's failures
-
-Paragraph 4 names Comilla Bigyan College, and paragraph 5 describes what broke there. This could embarrass DOT-iT, and the repository is public.
-
-**Fix:** write "a large college in Cumilla", or get DOT-iT's permission.
-
-## Medium flaws
-
-**8. Paragraph 5 is too long and repeats itself.** It has 217 words, almost a quarter of the statement. Cut these:
-- "I take part in these decisions daily" repeats the sentence before it.
-- "What I know now is enough to build working systems..." repeats paragraph 1.
-- "I want to learn this at Memorial" and "A master's would teach me..." make the same point.
-- The thesis comparison isn't needed, because this program is course-based only.
-
-**9. Maintenance is promised, but no course title mentions it.** Paragraph 7 says you'll learn "design, testing and maintenance at Memorial". Use:
-
-> What I learn about design and testing at Memorial will help me maintain systems of that size.
-
-**10. The freelancing sentences are vague.** They say "many" twice and never say what you did. Use:
-
-> At university, I freelanced with companies in Bangladesh, India and Dubai, including IMBD Agency and Beyond Bracket Ltd, where I [your actual task].
-
-**11. "After my IELTS exam" raises a needless question.** It tells the reader your test isn't done. Use "I plan to launch it in 2027" if true.
-
-**12. The long-term goal is weak.** iLovePDF doesn't connect to your story. About a dozen pharmacies already use your software, which is a stronger base. If you'd want this, say:
-
-> Later, I plan to start my own company, beginning with the kind of software I already build for pharmacies and shops.
-
-**13. The review finding is vague and unconnected.** The paper has the exact number:
-
-> Of the 27 fully self-driving robots, only two were tested in real conditions.
-
-Expect the question "Was yours?" The repo shows no completed field trial.
-
-**14. The ending is generic.** Try:
-
-> The next time I change a system that people depend on, I want to know what it will break before they do.
-
-## Small fixes
-
-- **"CSE degree":** write "Computer Science and Engineering (CSE) degree".
-- **"Many are still in use":** say what. "Many of these systems are still in use."
-- **"I have worked there full-time":** add "as a software engineer".
-- **"publish applications":** use "release applications".
-- **"take deeper knowledge":** use "require deeper knowledge", if you keep the sentence.
-- **Grades order:** the A+ came in Fall 2024, so put it before the final 3.69 to follow the time-order rule.
-- **Page break:** paragraph 4 spills two lines onto page 2, against the one-argument-per-page rule. The cuts above should help.
-
-## Outside the statement
-
-- **English test:** Memorial accepts a Medium of Instruction letter from universities that teach in English, so you may not need IELTS. Confirm with gradapply@mun.ca.
-- **That certificate has a date problem:** it is dated October 6 and says the degree was awarded, but the transcript says November 26. Ask BAIUST to correct it.
-- **AI use:** no Memorial rule on AI in application statements was found, but the form itself could not be seen. The repo's edit history is public, so answer honestly if asked.
-- **Deadline:** April 1 for international applicants.
-
-## What to keep
-
-- The college software story, especially "I still missed things".
-- The honest GPA sentence, which matches the transcript.
-- The simple English.
-- The length: 943 words, within the 600 to 1,000 Memorial's video suggests.
-
-## Four answers needed from you
-
-1. Did you find the robot test problem yourself, and can you explain it?
-2. What did you do at IMBD Agency and Beyond Bracket?
-3. Do your teams use design reviews or a shared test plan?
-4. Why Memorial over Calgary? Cost, location or someone you know all count.
-
-Rough English is fine. These fixes would cut some sentences, so they wait for your approval.
-
-## Sources
-
-- [Program page](https://mun.ca/become/graduate/programs-and-courses/software-engineering/)
-- [Faculty page](https://www.mun.ca/engineering/graduate/programs/software-engineering/)
-- [Calendar 8.7](https://www.mun.ca/university-calendar/school-of-graduate-studies/school-of-graduate-studies/8/7/)
-- [How to apply](https://www.mun.ca/become/graduate/apply-to-memorial/)
-- [Deadlines](https://www.mun.ca/become/graduate/apply-to-memorial/application-deadlines/)
-- [Memorial Senate statement on generative AI](https://mun.ca/senate/media/production/memorial/administrative/senate/media-library/reports/Statement%20on%20Generative%20AI.pdf) (seen only in search results)
-- [Robot repo](https://github.com/baiust999/robort-code-from-pi)
-- [Letters repo](https://github.com/chinmoy567/RECOMENDATION-LATER)
+**Optional addition:** Software Design and Specification is also a core course, and it best fits the problem of one change breaking another. It is recommended, but not included above.
