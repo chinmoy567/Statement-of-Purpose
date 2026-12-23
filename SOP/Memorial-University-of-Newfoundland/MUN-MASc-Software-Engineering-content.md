@@ -213,7 +213,7 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 840 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 861 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
 - `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 5000 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
