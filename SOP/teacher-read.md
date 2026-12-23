@@ -1,74 +1,83 @@
 # Professor skim test: Memorial MASc in Software Engineering, Fall 2027
 
-One skim, then a second look only to quote lines. The statement was not edited. Facts were not checked against other files; "doubt" means a reader would doubt it, not that it is false.
+Cold read of the current statement on 2026-12-23: one skim, then a second look only to quote lines. The statement was not edited. Facts were not checked against other files or websites; "doubt" means a reader would doubt it, not that it is false.
 
 ## Verdict
 
-**Maybe, leaning yes.** I would meet him because of the robot and the software people use. The need for the degree is clear. "Why Memorial" is thin, and two or three lines work against him.
+**YES, a moderate yes rather than a strong one.** The need is real and specific: fixing one part of a college system broke another, and checking by hand was not enough. That leads straight to the courses they want. What holds it back is an ordinary CGPA, client claims with little proof, and a weak last page.
+
+Skim test: **pass**. Both must-answer questions (what and why; why this program) can be answered from memory.
 
 ## What I remembered after one read
 
-1. A rescue robot that lets a trapped person answer by tapping a screen, and works without internet.
-2. He has real clients: pharmacies, a college, an IELTS app.
-3. Grades were weak, then rose.
-4. "I learn by doing", because it is said about eight times.
+1. **What and why:** software engineering, to learn design and testing, because their changes to a college system kept breaking other parts.
+2. **Two things they did:** the rescue robot that works without internet and lets a trapped person answer by tapping a screen; the college software where fees, results and student records share data.
+3. **Why Memorial:** course-based, all software engineering, a required verification course, a team capstone. Clear, but no detail that belongs to Memorial alone except the course names.
+4. **Also stuck:** the father's medicine shop; GPA fell to 2.89 and recovered to 3.69.
+5. **Did not stick:** the agency names, the 39-paper review, the closing.
 
-I did not remember any reason that belongs to Memorial, except that it has a capstone.
+## Where I got lost or reread
 
-## Skim questions
-
-- **What and why?** Clear. He builds software but was never properly taught to design, test and maintain large systems.
-- **Why this program?** Only partly. He wants course-based, practical study. Many universities offer that.
-
-## Problems, most serious first
-
-1. **Why Memorial is generic.** "I chose Memorial because its courses match how I like to learn." and "The courses go from software design to testing and verification. They also cover algorithms, databases and cloud computing." Change the university name and it still works. Only "Software Engineering Capstone" is specific, and no course is tied to a problem he has met.
-2. **He dismisses theory, then asks for it.** "My computer science degree also had many theory courses that I did not really need for software work." After "my grades were not always strong", this reads as an excuse. He also wants verification and algorithms, which are theory-heavy.
-3. **He undercuts his own work.** "A little knowledge can build large systems like mine, but maintaining, scaling and making big decisions about them needs deeper software and industry education." I reread this. It says his systems took little knowledge, and "large" has no evidence behind it.
-4. **The need has no example.** "I need to learn how to design, test and maintain large systems properly." Good claim, but no moment when a design failed, a test was missing or a system would not scale. This is the biggest missed chance.
-5. **"Not a narrow thesis" may annoy the reader.** "AI now writes code easily, so I want a course-based degree, not a narrow thesis, where projects teach me architecture, design, verification and algorithms so I can guide AI, check its work and build and test better." The people reading supervise theses. The "so" does not follow either: AI writing code is no argument against a thesis. The sentence is also overloaded.
-6. **Repetition.** "which is how I learn best", "learned most things by doing projects", "learning mostly by doing", "I want to learn by doing", "learning through projects". I was bored by the third.
-7. **Circular reasoning.** "This program is about software engineering, so I can study what I do at work. That is why I want to go to Memorial." This explains the subject, not the university.
-
-## Claims I would challenge in an interview
-
-| Line | Why I doubt it | Question |
+| Quote | Problem | Hand to |
 |---|---|---|
-| "All are still in use." | Absolute, no number | How many pharmacies? How do you know? Who maintains them? |
-| "I freelanced heavily with many companies in Bangladesh, India and Dubai" | "Heavily" and "many", no names or counts | Name two. What was your part? |
-| "I make these decisions daily" | He joined as an intern in June 2026 and graduated in November | Which architecture decision was yours, and what did you reject? |
-| "I did most of the work, including the software and hardware." | Team of three; may sound ungenerous | What did the other two do? |
-| "I am going to publish this review, and my capstone project as a research paper." | A plan stated as a certainty | Is it submitted? Where? |
-| "I will launch it very soon as a SaaS application." | Vague promise | What works today? Who has tested it? |
-| "If that connection drops, the robot stops by itself." | Good safety feature, but raises an obvious problem | What happens to the trapped person if it stops out of range? |
+| "I am building an IELTS app on my own... I will launch it as a SaaS application very soon after my IELTS exam." | I stopped here. Why does the launch wait for the exam? It also tells me the English test is not done. | sop-editor |
+| "I freelanced heavily with many companies in Bangladesh, India and Dubai, including IMBD Agency and Beyond Bracket Ltd, joining their teams. I also worked with many agencies and their freelancing teams." | Two sentences that sound the same. Company, agency, team: who employed whom, and to do what? | sop-plain-english-writer |
+| "Very few of the fully self-driving robots were tested in real conditions." | A finding with no consequence. Their robot is driven by a person, but the link is never stated. | sop-flow-editor |
+| "The internet may be down after a disaster, so the robot does not need it. The robot's Raspberry Pi and the laptop join the same Wi-Fi network." | Brief stop: whose Wi-Fi, if the building is damaged? | sop-editor |
+| "A master's would teach me proper methods for writing requirements, designing and testing" | Requirements appears here for the first time as a need; the story was about design and testing. | sop-flow-editor |
 
-## Time and topic jumps
+## Where I was bored
 
-- **Backwards jump.** Paragraph 2 ends "In November 2026, I completed my four-year CSE degree". Paragraph 3 returns to the final-year project, and paragraph 4 to "At university, I freelanced heavily", then June 2026. Topic grouping makes this tolerable, but the freelancing is split between paragraphs 2 and 4.
-- **Project order.** The final-year project comes before the earlier university freelancing.
-- **Sudden turn in paragraph 3.** "Very few of the fully self-driving robots were tested in real conditions." His robot is driven by a person, and the link is never stated.
-- **Sudden turn in paragraph 2.** "I enjoy hands-on tasks" sits between joining university and grades.
-- **Weak fit in the goals.** He describes "very big and complex software", then "web applications like the popular iLovePDF" and "small SaaS apps". The second half does not obviously need this degree.
+- The work and needs paragraphs are long blocks. The best story (the college software) starts in the middle of the second one, after three general sentences: "Much of my day goes into discussing with clients and teammates what to build..."
+- The same need is stated about four times: "I need to learn how to design, test and maintain large systems properly"; "I do not yet know how to design a system so that one change does not break another, or how to test it properly"; "maintaining them, scaling them and making big decisions about them take deeper knowledge of software engineering"; "What I learn about design, testing and maintenance at Memorial".
+- "I can already build working software" returns as "What I know now is enough to build working systems".
+- The closing repeats the opening and adds nothing: "My degree and client work have prepared me for this program."
 
-## Generic or flat lines
+## Claims I doubted
 
-- "My degree and client work have prepared me for this program." Could be anyone.
-- "At Memorial, I want to learn to design and test software well." Repeats paragraph 1.
-- The closing paragraph adds nothing new.
+1. "I freelanced heavily with many companies in Bangladesh, India and Dubai": "many" three times all in the freelancing paragraph, with no role, project or number.
+2. "about a dozen local pharmacies", "seven or eight e-commerce platforms", "Many are still in use": a lot for a student. Were these separate systems or one product installed many times?
+3. "I did most of the work, including the software, hardware and integration. My teammates helped me with the documentation and funding.": honest, but hard on the teammates, and awkward beside a capstone chosen for teamwork.
+4. "I am preparing both this review and a research paper on my capstone project for publication.": two papers in progress, no venue or stage. I give it no credit yet. "Capstone" here is also the "final-year project" above, and later means Memorial's course.
+5. The robot has no test result: no range, no trial, no failure. After saying other robots were rarely "tested in real conditions", they invite the question about their own.
+6. "I take part in these decisions daily.": a large role for someone full-time since 1 December 2026.
+7. "Memorial's course-based program can teach me... which is how I learn best": asserted, though the learning-by-doing background supports it.
+8. "web applications that many people use, like the popular iLovePDF": a wish, not a plan, and unrelated to the large systems they want to study.
+
+## Generic or machine-sounding lines
+
+Overall it reads like a person: plain, uneven, with specific facts. I saw no obvious sign of machine writing. This is an impression, not proof of who wrote it. The flat lines are generic, and applicants write such lines too:
+
+- "maintaining them, scaling them and making big decisions about them take deeper knowledge of software engineering"
+- "This work has taught me to understand what clients need and plan around it."
+- "After it, I could bring better design and testing to my clients, my team and, later, my own company."
+
+## Interview questions I would ask
+
+1. Take one bug where a change to fees or results broke something else. What was the cause, and what test would have caught it?
+2. Which parts of the college system did you write yourself?
+3. How far does the robot's Wi-Fi reach through walls, and where did you test it?
+4. What exactly did your two teammates do?
+5. Are the pharmacy systems one codebase or a dozen? How do you update them?
+6. What happened in your second semester, and what changed after it?
+7. What stage are the two papers at, and where will you send them?
+8. You already build with a team at work. What will the capstone give you that work does not?
+9. You have a full-time job. Why leave it for a degree now, and why in Canada?
 
 ## What works
 
-- Plain, honest English. It sounds like a person, not a template.
-- "The rescuer can talk to a trapped person, who can answer by tapping its screen if they cannot speak." The best line here.
-- "The internet may be down after a disaster, so the robot does not need it." A design choice with its reason.
-- "my semester GPA rose from 2.89 (Spring 2023) to 3.69 (Spring 2026)". Honest, with numbers and relevant courses.
-- "I can already build working software, but I need to learn how to design, test and maintain large systems properly." The argument in one sentence.
-- Named employers make the career goal believable.
+- "When we changed one part, another part sometimes broke, and we found out only after the college told us." The best line in the statement. Honest, concrete, and a real software engineering problem.
+- "That helped, but it was slow, and I still missed things." It leads directly to "I need it, because checking by hand was not enough."
+- "who can answer by tapping its screen if they cannot speak". I will remember this robot.
+- The GPA dip is stated with numbers and no excuse.
+- "These are several subjects, so a course-based degree suits me better than a thesis on one topic." A sensible reason, given plainly.
+- The English is simple. A non-native reader can follow all of it at speed.
 
-## Hand-offs
+## Fix first
 
-- `sop-researcher`, then `sop-university-tailor`: items 1 and 7.
-- `sop-interviewer` or `sop-story-miner`: item 4, plus counts for the client claims. Ask the applicant; do not invent.
-- `sop-sentence-naturalizer`: items 2, 3 and 5.
-- `sop-flow-editor`: repetition and jumps.
-- `sop-fact-checker`: publication, "still in use" and launch claims.
+1. The IELTS launch sentence: it raises a doubt for no gain.
+2. The two freelancing sentences: say what was done, for whom.
+3. One robot test fact, only if a real one exists.
+4. The iLovePDF line and the closing: the last impression is the weakest part.
+
+Any cut is the applicant's decision. New facts must come from the applicant.
