@@ -34,6 +34,7 @@ Found during research:
 - Applicant asked 2026-12-22 to leave the doctors' websites out of section 4.
 - Applicant asked 2026-12-22: present the diagram web app only as a personal project (no 'live for many users' claim, no mention of ASCII; applicant said 'I didn't build any ASCII diagram', which differs from the repo description above, so confirm before naming that feature). IELTS app: for exam candidates, practice and tests for every module, like computer-delivered IELTS; launching very soon.
 - Stated 2026-12-22: the Cumilla Biggan College system and the study abroad agency software were built by a DOT-iT team that included the applicant, not by the applicant alone.
+- College name (stated 2026-12-23): the applicant gives it as "Comilla Bigyan College"; use this spelling (replaces "Cumilla Biggan College" above).
 - IELTS app (confirmed by the applicant 2026-12-22): still being built, not completed; to be launched soon as a SaaS application. Never write that it is built or live until they say so.
 - Applicant asked 2026-12-22 to remove the diagram web app from the statement completely; do not add it back.
 - 2026-12-22: goals paragraph reworded at the applicant's request: keep the goals but do not use the words 'short-term' or 'long-term' (say 'after graduation' and 'in the future'). Name only BJIT and Brain Station 23 (Dhaka), not DataSoft.
