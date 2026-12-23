@@ -59,7 +59,8 @@ Found during research:
 
 - 2026-12-23 (replaces the earlier section 6 and conclusion notes above): at the applicant's request, repetition was cut. Learning by doing now appears only in the introduction, 'I want to' only once (career goal), and the lab-work-first sentence is gone. Section 6 opens with the program's software engineering focus. A personal reason for choosing MUN is still needed.
 
-- 2026-12-23 (latest for sections 5 and 6): the applicant asked to cut the AI sentences; do not add them back without a real example. Section 6 now names Software Verification and Validation and Applied Algorithms (both core), the applicant's A+ in algorithms (CSE 221), the two electives, and the team capstone. The reasons were worded by Claude at the applicant's request; applicant to confirm they are true.
+- 2026-12-23 (latest for sections 5 and 6): the applicant asked to cut the AI sentences; do not add them back without a real example. Section 6 now names Software Verification and Validation and Applied Algorithms (both core), the applicant's A+ in algorithms (CSE 221), the two electives, and the team capstone. The reasons were worded by Claude at the applicant's request; the applicant confirmed on 2026-12-23 that they are true.
+- College software story in section 5 (confirmed true by the applicant 2026-12-23): fees, results and student records share the same data; changing one part sometimes broke another and the college reported it; the applicant traced and fixed each error, then checked connected parts by hand before every update. Open: whether DOT-iT is comfortable with the college being named next to this problem.
 
 ## The Statement of Interest (MUN's name for the SOP)
 
