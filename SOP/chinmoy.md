@@ -8,7 +8,7 @@ Much of my day goes into discussing with clients and teammates what to build and
 
 ## 2. Why Memorial University
 
-I chose Memorial because the whole program is about software engineering, which is what I do at work. My computer science degree covered many areas of computing, and only some of them were about this. Software Verification and Validation is a core course at Memorial. I need it, because checking by hand was not enough. Applied Algorithms would build on the algorithms course I took at BAIUST, where I got an A+. An elective in databases would help me organise the stock and sales records my clients depend on. Cloud computing would help me run the SaaS apps I plan to publish. In my undergraduate capstone, I did most of the work myself. Memorial's Software Engineering Capstone is a team project, so I would learn to share design and testing with other engineers, as I will have to on larger systems.
+I chose Memorial because the whole program is about software engineering, which is what I do at work. My computer science degree covered many areas of computing, and only some of them were about this. Software Verification and Validation is a core course at Memorial. I need it, because checking by hand was not enough. Applied Algorithms would build on the algorithms course I took at BAIUST, where I got an A+. An elective in databases would help me organise the stock and sales records my clients depend on. Cloud computing would help me run the SaaS apps I plan to publish. Memorial's Software Engineering Capstone is also a team project. At DOT-iT, I already build software with a team, and the capstone would let me practise better ways to design and test software together.
 
 ## 3. What changed and why
 
@@ -32,7 +32,6 @@ I chose Memorial because the whole program is about software engineering, which 
 - **Databases:** linked to the stock and sales records in your pharmacy software.
 - **Cloud computing:** linked to your plan to publish SaaS apps.
 - **Requirements:** "which I could use with clients".
-- **Capstone:** "as I will have to on larger systems", based on your goal of joining BJIT or Brain Station 23.
 
 **Facts to confirm:**
 
