@@ -223,4 +223,4 @@ CGPA = Σ (credits in a course × grade point earned in that course) / total num
 - Also did much freelance work while studying at BAIUST (told 2026-12-20).
 - While studying, worked with many companies in Bangladesh, India and Dubai (told 2026-12-20), also as a member of their teams. Company names (told 2026-12-23): IMBD Agency and Beyond Bracket Ltd are the two to name; also worked with many other agencies and their freelancing teams.
 - Always had a soft spot for building software: big systems, things from scratch, combining many parts into a product (told 2026-12-20).
-- Rescue robot (told 2026-12-21): team project; built both hardware and software myself. Teammates helped only with documentation and funding.
+- Rescue robot (told 2026-12-21): team project; built both hardware and software myself. Teammates helped only with documentation and funding. Confirmed 2026-12-23: did the software, hardware and integration; teammates helped with documentation and funding.
