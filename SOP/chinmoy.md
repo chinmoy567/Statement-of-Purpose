@@ -8,7 +8,7 @@ Much of my day goes into discussing with clients and teammates what to build and
 
 ## 2. Why Memorial University
 
-I chose Memorial because the whole program is about software engineering, which is what I do at work. My computer science degree covered many areas of computing, and only some of them were about this. Software Verification and Validation is a core course at Memorial, and it deals with the problem I described above: finding errors before the client does. Applied Algorithms is also core. I earned an A+ in algorithms at BAIUST, and I would like to go further, because software that is fast with a little data can become slow as the data grows. An elective in databases would help me organise the stock and sales records my clients depend on. Cloud computing would help me run the SaaS apps I plan to publish. In my undergraduate capstone, I did most of the work myself. Memorial's Software Engineering Capstone is a team project, so I would learn to share design and testing with other engineers, as I will have to on larger systems.
+I chose Memorial because the whole program is about software engineering, which is what I do at work. My computer science degree covered many areas of computing, and only some of them were about this. Software Verification and Validation is a core course at Memorial. I need it, because checking by hand was not enough. Applied Algorithms would build on the algorithms course I took at BAIUST, where I got an A+. An elective in databases would help me organise the stock and sales records my clients depend on. Cloud computing would help me run the SaaS apps I plan to publish. In my undergraduate capstone, I did most of the work myself. Memorial's Software Engineering Capstone is a team project, so I would learn to share design and testing with other engineers, as I will have to on larger systems.
 
 ## 3. What changed and why
 
@@ -20,15 +20,15 @@ I chose Memorial because the whole program is about software engineering, which 
 | Subjects listed at the end | Each subject follows the problem it solves | The reasons now come from your work |
 | "I want to learn this at Memorial" | Removed | The next paragraph covers Memorial |
 | "several subjects... better than a thesis on one topic" | Your work needs all of these subjects | The reason is now practical |
-| "so every student learns to test software properly" | Linked to finding errors before the client does | The old line described the course, not your need |
-| "I would like to go further" with no reason | Adds slow software as data grows | It explains your interest |
+| "so every student learns to test software properly" | "I need it, because checking by hand was not enough" | The old line described the course, not your need |
+| "I would like to go further" with no reason | "would build on the algorithms course I took at BAIUST" | It is simpler and states only facts |
 | Databases and cloud computing in one general line | Client records and your SaaS plans | Both come from other parts of your statement |
 
 ## 4. Please check these
 
 **Reasons Claude worded for you.** Keep each one only if it is true:
 
-- **Algorithms:** "so that my systems keep working well as they grow" and "can become slow as the data grows". These are general facts, not problems you said you had.
+- **Algorithms:** "so that my systems keep working well as they grow". This is a general fact, not a problem you said you had.
 - **Databases:** linked to the stock and sales records in your pharmacy software.
 - **Cloud computing:** linked to your plan to publish SaaS apps.
 - **Requirements:** "which I could use with clients".

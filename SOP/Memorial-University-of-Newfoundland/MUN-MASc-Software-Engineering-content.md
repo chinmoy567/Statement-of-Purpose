@@ -62,6 +62,8 @@ Found during research:
 - 2026-12-23 (latest for sections 5 and 6): the applicant asked to cut the AI sentences; do not add them back without a real example. Section 6 now names Software Verification and Validation and Applied Algorithms (both core), the applicant's A+ in algorithms (CSE 221), the two electives, and the team capstone. The reasons were worded by Claude at the applicant's request; the applicant confirmed on 2026-12-23 that they are true.
 - College software story in section 5 (confirmed true by the applicant 2026-12-23): fees, results and student records share the same data; changing one part sometimes broke another and the college reported it; the applicant traced and fixed each error, then checked connected parts by hand before every update. Open: whether DOT-iT is comfortable with the college being named next to this problem.
 
+- 2026-12-23 (section 6): the applicant rejected "so every student learns to test software properly", "is also core" and "I would like to go further" as AI-sounding. Replaced with two plain sentences; do not add them back.
+
 ## The Statement of Interest (MUN's name for the SOP)
 
 **Applicant's target intake: Fall 2027.**
@@ -219,7 +221,7 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 943 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 942 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
 - `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 5544 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
