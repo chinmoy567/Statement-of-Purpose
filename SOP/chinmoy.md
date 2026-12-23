@@ -1,6 +1,3 @@
-
----
-
 # Revised paragraphs: Academic Motivation and Why Memorial University
 
 Written 2026-12-23. These are suggestions. The statement itself was not changed.
