@@ -36,6 +36,7 @@ Found during research:
 - Stated 2026-12-22: the Cumilla Biggan College system and the study abroad agency software were built by a DOT-iT team that included the applicant, not by the applicant alone.
 - College name (stated 2026-12-23): the applicant gives it as "Comilla Bigyan College"; use this spelling (replaces "Cumilla Biggan College" above).
 - IELTS app (confirmed by the applicant 2026-12-22): still being built, not completed; to be launched soon as a SaaS application. Never write that it is built or live until they say so.
+- IELTS app timing (stated 2026-12-23): to be published very soon after the applicant takes their own IELTS exam. If the exam is taken before submission, update this sentence.
 - Applicant asked 2026-12-22 to remove the diagram web app from the statement completely; do not add it back.
 - 2026-12-22: goals paragraph reworded at the applicant's request: keep the goals but do not use the words 'short-term' or 'long-term' (say 'after graduation' and 'in the future'). Name only BJIT and Brain Station 23 (Dhaka), not DataSoft.
 - Style requested 2026-12-21: simple, easy English.
@@ -213,7 +214,7 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 862 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 866 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
 - `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 5000 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
