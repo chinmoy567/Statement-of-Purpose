@@ -59,6 +59,8 @@ Found during research:
 
 - 2026-12-23 (replaces the earlier section 6 and conclusion notes above): at the applicant's request, repetition was cut. Learning by doing now appears only in the introduction, 'I want to' only once (career goal), and the lab-work-first sentence is gone. Section 6 opens with the program's software engineering focus. A personal reason for choosing MUN is still needed.
 
+- 2026-12-23 (latest for sections 5 and 6): the applicant asked to cut the AI sentences; do not add them back without a real example. Section 6 now names Software Verification and Validation and Applied Algorithms (both core), the applicant's A+ in algorithms (CSE 221), the two electives, and the team capstone. The reasons were worded by Claude at the applicant's request; applicant to confirm they are true.
+
 ## The Statement of Interest (MUN's name for the SOP)
 
 **Applicant's target intake: Fall 2027.**
@@ -216,8 +218,8 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 831 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
-- `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 4940 characters). Regenerate it after every `.tex` change.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 943 words (counted 2026-12-23), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 5544 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
 - [Review-Paper-Project](https://github.com/chinmoy567/Review-Paper-Project) (given 2026-12-22) is a different, larger draft pipeline (100+ papers). The SOP uses the 39-paper review only; applicant to confirm.
