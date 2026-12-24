@@ -223,8 +223,8 @@ Current course instructors are not confirmed.
 
 ## Files
 
-- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 960 words (counted 2026-12-24), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
-- `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 5544 characters). Regenerate it after every `.tex` change.
+- `MUN-MASc-Software-Engineering.tex` and `.pdf`: the only Statement of Interest, the full draft, 2 pages, 996 words (counted 2026-12-24), no `[PLACEHOLDER]` markers. Intake is Fall 2027.
+- `MUN-MASc-Software-Engineering.txt`: the same text as plain text, to paste into the online form (about 5833 characters). Regenerate it after every `.tex` change.
 - **Do not trim it.** The applicant will trim it later.
 - 2026-12-22: section 3 (Academic Projects and Research Experience) rewritten to 150 words or fewer at the applicant's request, worded and angled differently from both MUN letters (re-read 2026-12-22). The LLM/RAG testing sentences were dropped from it. Later the same day, at the applicant's request: plain explanation of the robot, test details removed, and a statement that they are going to publish both the review paper and a research paper on the capstone.
 - [Review-Paper-Project](https://github.com/chinmoy567/Review-Paper-Project) (given 2026-12-22) is a different, larger draft pipeline (100+ papers). The SOP uses the 39-paper review only; applicant to confirm.
@@ -236,7 +236,7 @@ Full reports: `SOP/06-review.md` (logic, order), `SOP/07-ai-audit.md`, `SOP/09-f
 
 - Memorial facts rechecked: degree name, course-based, Fall intake, course projects and required team capstone are correct. Algorithms is core; databases (COMP 6908) and cloud computing (COMP 6910) are electives.
 - "Very few of the fully self-driving robots were tested in real conditions" is supported: 2 of 27 fully autonomous papers had a real-world field test (`data/analysis_output.md`, review repo). The 15% figure is for all 39 papers. This replaces finding 4 in `07-ai-audit.md` and the "check the exact count" note in `06-review.md`.
-- Robot limits in its repo: tested only on indoor floors, no rubble trials; tap-to-answer marked `[NOT VERIFIED]` on the physical display (test I29); the Wi-Fi comes from an ordinary router.
+- Robot limits in its repo: tested only on indoor floors, no rubble trials; tap-to-answer works on the real screen (confirmed by the applicant 2026-12-24; the repo still marks test I29 `[NOT VERIFIED]`, so update it there); the Wi-Fi comes from an ordinary router.
 - Both papers are still drafts in their repos; no submission record found.
 - Program English tier (6.5 or 7) is unclear: the 2026-12-23 reading did not find the higher tier on the program page. Ask gradapply@mun.ca.
 
